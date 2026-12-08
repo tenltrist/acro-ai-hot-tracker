@@ -1,61 +1,60 @@
 {
-  "generated_at": "2026-12-07T05:40:37",
+  "generated_at": "2026-12-08T09:21:57",
   "category_mix": {
-    "product": 430,
-    "company": 1134,
-    "market": 152,
-    "partnership": 151,
-    "event": 277,
-    "regulatory": 277,
-    "video": 57,
+    "product": 407,
+    "company": 1133,
+    "market": 165,
+    "partnership": 158,
+    "event": 281,
+    "regulatory": 290,
+    "video": 37,
     "award": 14,
-    "finance": 41,
+    "finance": 43,
     "research": 81
   },
   "source_mix": {
-    "ACRO official News - indexed RSS": 9,
+    "ACRO official News - indexed RSS": 8,
     "Google News RSS - ACROBiosystems": 12,
     "Google News RSS - ACROBiosystems PR Newswire": 3,
-    "Bing News RSS - ACROBiosystems backup": 1,
-    "ACRO official product and solution sitemap monitor": 30,
-    "ACRO official Events and Webinars - indexed RSS": 6,
-    "ACRO official Insights - indexed RSS": 29,
+    "Bing News RSS - ACROBiosystems backup": 2,
+    "ACRO official product and solution sitemap monitor": 7,
+    "ACRO official Events and Webinars - indexed RSS": 7,
+    "ACRO official Insights - indexed RSS": 26,
     "ACRO Japan official pages - indexed RSS": 8,
     "ACRO official YouTube channel": 20,
     "Business Wire - company pool indexed RSS": 30,
-    "Google News RSS - Thermo Fisher": 97,
     "Thermo Fisher official press releases - indexed RSS": 13,
+    "Google News RSS - Thermo Fisher": 98,
+    "Bing News RSS - Thermo Fisher backup": 8,
     "BioSpace - All News official RSS": 20,
-    "Fierce Biotech - official RSS": 23,
-    "GEN - official biotechnology RSS": 10,
-    "Technology Networks - life science topic indexed RSS": 19,
+    "Fierce Biotech - official RSS": 24,
+    "Fierce Pharma - official RSS": 22,
+    "GEN - official biotechnology RSS": 9,
+    "Technology Networks - life science topic indexed RSS": 23,
     "Labiotech - official European biotech RSS": 12,
-    "Pharmaceutical Technology - manufacturing topic indexed RSS": 9,
-    "BioProcess Online - bioprocess topic indexed RSS": 7,
-    "SelectScience - life science product indexed RSS": 14,
-    "BioSpectrum Asia - APAC biotech indexed RSS": 14,
-    "Korea Biomedical Review - indexed RSS": 20,
-    "BioSpectrum India - indexed RSS": 16,
-    "Google News RSS - Cytiva": 21,
-    "Nikkan Yakugyo - life science indexed RSS": 29,
+    "Pharmaceutical Technology - manufacturing topic indexed RSS": 10,
+    "BioProcess Online - bioprocess topic indexed RSS": 6,
+    "SelectScience - life science product indexed RSS": 13,
+    "BioSpectrum Asia - APAC biotech indexed RSS": 15,
+    "Sartorius official Newsroom - indexed RSS": 5,
+    "Google News RSS - Sartorius": 13,
+    "Korea Biomedical Review - indexed RSS": 23,
+    "BioSpectrum India - indexed RSS": 18,
+    "Google News RSS - Cytiva": 20,
+    "Nikkan Yakugyo - life science indexed RSS": 30,
     "Mix Online - official Japan pharma RSS": 30,
     "Google News RSS - Takeda Pharmaceutical": 30,
-    "Google News RSS - Daiichi Sankyo": 30,
-    "Nikkei Biotech - company pool indexed RSS": 9,
+    "Nikkei Biotech - company pool indexed RSS": 10,
     "Pharmcube / ByDrug - company pool indexed RSS": 20,
-    "Merck KGaA Life Science official news - indexed RSS": 3,
-    "Google News RSS - Merck KGaA Life Science": 17,
+    "Merck KGaA Life Science official news - indexed RSS": 4,
+    "Google News RSS - Merck KGaA Life Science": 15,
     "Google News RSS - Bio-Techne": 29,
-    "PR Newswire - expanded competitor pool indexed RSS": 13,
-    "Sartorius official Newsroom - indexed RSS": 4,
-    "Google News RSS - Sartorius": 6,
+    "PR Newswire - expanded competitor pool indexed RSS": 12,
     "Miltenyi group official news - indexed RSS": 5,
     "Thermo Fisher Biotech at Scale RSS": 10,
     "Thermo Fisher official Events and Webinars - indexed RSS": 20,
-    "Thermo Fisher Japan official pages - indexed RSS": 5,
-    "Bing News RSS - Thermo Fisher backup": 8,
-    "Google News RSS - Thermo Fisher Japan": 15,
-    "Sartorius official YouTube channel": 20,
+    "Thermo Fisher Japan official pages - indexed RSS": 6,
+    "Google News RSS - Thermo Fisher Japan": 16,
     "Miltenyi Biotec official YouTube channel": 17,
     "SEC EDGAR - Thermo Fisher filings indexed RSS": 1,
     "AMED - Japan life science funding and policy indexed RSS": 19,
@@ -69,7 +68,7 @@
     "PR Times - Japan biotech indexed RSS": 30,
     "PR Times - monitored company pool indexed RSS": 17,
     "Yakuji Nippo - official Japan pharma RSS": 25,
-    "Bioon - China life science indexed RSS": 11,
+    "Bioon - China life science indexed RSS": 9,
     "Jiemian Health - China pharma indexed RSS": 30,
     "36Kr Health - China biotech indexed RSS": 30,
     "JBA - public life science events": 9,
@@ -77,13 +76,13 @@
     "JSRM - regenerative medicine events": 18,
     "PMDA - life science and regenerative medicine updates": 14,
     "Crossref - Miltenyi Biotec affiliation records": 20,
-    "ClinicalTrials.gov - monitored company sponsors and collaborators": 96,
-    "Google News RSS - Abcam": 4,
+    "ClinicalTrials.gov - monitored company sponsors and collaborators": 97,
+    "Google News RSS - Abcam": 5,
     "Abcam official press releases - indexed RSS": 20,
     "Google News RSS - Promega": 4,
-    "Promega official press releases - indexed RSS": 24,
+    "Promega official press releases - indexed RSS": 25,
     "Google News RSS - R&D Systems": 3,
-    "Google News RSS - Proteintech": 3,
+    "Google News RSS - Proteintech": 2,
     "Google News RSS - Sigma-Aldrich": 1,
     "Google News RSS - STEMCELL Technologies": 3,
     "Business Wire - expanded competitor pool indexed RSS": 10,
@@ -91,7 +90,7 @@
     "Google News RSS - Takara Bio": 14,
     "Nikkei Biotech - expanded competitor pool indexed RSS": 13,
     "FIRM - regenerative medicine events official RSS": 3,
-    "FIRM - regenerative medicine industry updates official RSS": 5,
+    "FIRM - regenerative medicine industry updates official RSS": 4,
     "Abcam official webinars and events - indexed RSS": 1,
     "Promega official webinars and events - indexed RSS": 3,
     "Promega official technical resources and videos - indexed RSS": 4,
@@ -99,15 +98,15 @@
     "Bio-Techne official life science events - indexed RSS": 6,
     "BD Biosciences official newsroom - indexed RSS": 13,
     "BD Biosciences single-cell product updates - indexed RSS": 25,
-    "BD Biosciences official technical talks and videos - indexed RSS": 29,
-    "STEMCELL Technologies official webinars and events - indexed RSS": 10,
+    "BD Biosciences official technical talks and videos - indexed RSS": 28,
+    "STEMCELL Technologies official webinars and events - indexed RSS": 9,
     "Sino Biological official webinars and events - indexed RSS": 2,
     "Takara Bio official news releases - indexed RSS": 10,
     "Takara Bio official technical events - indexed RSS": 1,
     "Takara Bio official videos and webinars - indexed RSS": 1,
     "PR Times - expanded competitor pool indexed RSS": 2,
-    "Merck Life Science official events and resources - indexed RSS": 7,
-    "Merck Life Science Japan official pages - indexed RSS": 9,
+    "Merck Life Science official events and resources - indexed RSS": 5,
+    "Merck Life Science Japan official pages - indexed RSS": 7,
     "Sartorius official events and knowledge - indexed RSS": 9,
     "Miltenyi Biotec official events - indexed RSS": 3,
     "Miltenyi Biotec Japan official pages - indexed RSS": 1,
@@ -115,37 +114,38 @@
     "Crossref - Abcam affiliation records": 10,
     "Promega Japan official pages - indexed RSS": 18,
     "Crossref - Promega affiliation records": 20,
-    "Bio-Techne official technical resources and videos - indexed RSS": 6,
+    "Bio-Techne official technical resources and videos - indexed RSS": 7,
     "BD Biosciences Japan official pages - indexed RSS": 1,
     "Sino Biological official products, resources and videos - indexed RSS": 8,
     "Takara Bio Japan official pages - indexed RSS": 6,
     "Takeda official press releases - indexed RSS": 2,
-    "Takeda Japan local news releases - indexed RSS": 26,
+    "Takeda Japan local news releases - indexed RSS": 25,
     "Astellas global newsroom - official RSS": 5,
     "Astellas Japan newsroom - official RSS": 4,
     "Google News RSS - Astellas Pharma": 29,
-    "Google News RSS - Eisai": 29,
     "Daiichi Sankyo global press releases - official JSON": 30,
     "Daiichi Sankyo Japan press releases - official JSON": 30,
-    "Eisai global news - official indexed RSS": 19,
-    "Eisai Japan news - official indexed RSS": 17,
+    "Google News RSS - Daiichi Sankyo": 29,
+    "Eisai global news - official indexed RSS": 20,
+    "Eisai Japan news - official indexed RSS": 16,
+    "Google News RSS - Eisai": 29,
     "Cytiva official press releases - indexed RSS": 30,
     "Cytiva official insights - indexed RSS": 30,
     "Cytiva official Webinar Hub": 30,
     "Google News RSS - Cytiva Japan": 6,
     "FUJIFILM Wako global official news": 6,
     "FUJIFILM Wako Japan new products": 16,
-    "FUJIFILM Wako Japan seminars and exhibitions": 6,
+    "FUJIFILM Wako Japan seminars and exhibitions": 5,
     "Google News RSS - FUJIFILM Wako": 7,
     "Nacalai Tesque official events and presentations": 13,
     "Nacalai Tesque official announcements": 15,
     "Nacalai Tesque official new products": 18,
-    "Chugai newsroom - official RSS": 6,
+    "Chugai newsroom - official RSS": 7,
     "Google News RSS - Chugai Pharmaceutical": 35,
     "Ono Pharmaceutical Japan news - official page": 38,
     "Google News RSS - Ono Pharmaceutical": 35,
     "Shionogi Japan news - official page": 50,
-    "Google News RSS - Shionogi": 32,
+    "Google News RSS - Shionogi": 33,
     "Tanabe Pharma Japan news - official page": 7,
     "Google News RSS - Tanabe Pharma": 33,
     "JCR Pharmaceuticals press releases - official page": 5,
@@ -153,15 +153,15 @@
     "PeptiDream R&D and IR blog - official page": 45,
     "PeptiDream official news - indexed RSS": 20,
     "Google News RSS - PeptiDream": 18,
-    "Kaken Pharmaceutical official news - indexed RSS": 11,
-    "Google News RSS - Kaken Pharmaceutical": 18,
+    "Kaken Pharmaceutical official news - indexed RSS": 10,
+    "Google News RSS - Kaken Pharmaceutical": 22,
     "Kissei Pharmaceutical news - official page": 17,
-    "Google News RSS - Kissei Pharmaceutical": 30,
-    "あすか製薬株式会社（集团子公司）官方新闻": 24,
+    "Google News RSS - Kissei Pharmaceutical": 29,
+    "あすか製薬株式会社（集团子公司）官方新闻": 25,
     "REPROCELL official news": 30,
-    "Google News RSS - REPROCELL": 7,
+    "Google News RSS - REPROCELL": 6,
     "KYORIN Pharmaceutical official news": 29,
-    "Rohto Pharmaceutical official news": 22,
+    "Rohto Pharmaceutical official news": 23,
     "Google News RSS - Rohto Pharmaceutical": 2,
     "Senju Pharmaceutical official news": 11,
     "Nobelpharma official news": 5,
@@ -176,31 +176,30 @@
     "Wakunaga Pharmaceutical official news": 30,
     "PharmaBio official news": 6,
     "MOLCURE official news": 7,
-    "Google News RSS - MOLCURE": 5,
+    "Google News RSS - MOLCURE": 7,
     "Toregem BioPharma official news": 5,
     "Perseus Proteomics official news": 9,
     "OncoTherapy Science official news": 20,
     "HanaVax official news": 5,
-    "Google News RSS - Kringle Pharma Inc": 17,
+    "Google News RSS - Kringle Pharma Inc": 18,
     "Cellusion Inc official news": 5,
-    "Google News RSS - Cellusion Inc": 1,
     "GAiA BioMedicine Inc official news": 4,
     "Orizuru Therapeutics Inc official news": 5,
     "ONODERA GT Pharma Co Ltd official news": 3,
     "Linqmed Inc official news": 3,
     "LUCA Science Inc official news": 1,
     "Kubota Pharmaceutical Holding official news": 14,
-    "Google News RSS - Kubota Pharmaceutical Holding": 24
+    "Google News RSS - Kubota Pharmaceutical Holding": 25
   },
   "signal_type_mix": {
-    "news": 2186,
-    "video": 87,
+    "news": 2202,
+    "video": 67,
     "filing": 1,
     "funding": 19,
-    "event": 149,
+    "event": 147,
     "research": 62,
     "regulatory": 14,
-    "clinical_trial": 96
+    "clinical_trial": 97
   },
   "companies": [
     {
@@ -2838,18 +2837,18 @@
     {
       "company_id": "acro",
       "company": "ACROBiosystems / 百普赛斯",
-      "item_count": 124,
-      "selected_count": 47,
+      "item_count": 99,
+      "selected_count": 25,
       "high_relevance_count": 11,
       "source_count": 13,
       "latest_activity": "2026-12-02",
       "event_mix": {
-        "market_activity": 25,
+        "market_activity": 26,
         "quality_supply": 8,
-        "product_platform": 40,
+        "product_platform": 17,
         "clinical_regulatory": 12,
-        "corporate_strategy": 18,
-        "target_therapy": 17,
+        "corporate_strategy": 16,
+        "target_therapy": 16,
         "regional_expansion": 2,
         "partnership_deal": 2
       },
@@ -2867,10 +2866,6 @@
           "count": 7
         },
         {
-          "label": "CAR-T",
-          "count": 4
-        },
-        {
           "label": "双抗 / 多抗",
           "count": 4
         },
@@ -2879,18 +2874,22 @@
           "count": 4
         },
         {
-          "label": "HER2",
+          "label": "CAR-T",
           "count": 3
         },
         {
-          "label": "细胞系 / 工程细胞",
-          "count": 3
+          "label": "基因治疗",
+          "count": 2
+        },
+        {
+          "label": "细胞因子",
+          "count": 2
         }
       ],
       "top_actions": [
         {
           "label": "口径与传播跟进",
-          "count": 124
+          "count": 99
         }
       ],
       "item_ids": [
@@ -2906,18 +2905,17 @@
         "ae6a492188785506",
         "955eb5dfa2d2195a",
         "4bbf8936e5f10643",
-        "a6b32f6c68ff3182",
         "34a5b9fce078c7dc",
         "a76c8c95f042a037",
         "76dfab5a93ab575a",
         "dc29980de79a3a62",
         "c51ecc9493888ec8",
         "0f55d4c05aafba01",
+        "07f153374d8d1942",
         "15ceb17228c72dd6",
         "da633c061340968d",
         "96b14d2829db56c4",
         "b8701c36491b8ec8",
-        "fe4c80b2df1c529a",
         "4b77aeb34583f97f",
         "b6e8a5fc6f7725f3",
         "04d1277b86673a2e",
@@ -2932,13 +2930,13 @@
         "893569e7c578cf32",
         "00be57c50625421b",
         "620efcf22eb28022",
+        "42bcf99a07fca215",
         "a8c0c42439643bf8",
         "3bf30c6ebe4b9df7",
         "6858bf4b793b0b96",
         "ea9fcd366e18e844",
         "7dd40653cf4cd1b7",
         "063b0d6679e072cb",
-        "363331fabbdc2806",
         "b9c3139a1c1c90b2",
         "dcd2f86a78783245",
         "2c5ba74c71c5e550",
@@ -2949,7 +2947,6 @@
         "c3944558211d8045",
         "ea54a465b2563822",
         "ed4b3c425fd54e7f",
-        "1c16a2693d655aaf",
         "97b759964e39585b",
         "6c204c3b7b65c7cb",
         "a881986027025ba6",
@@ -2968,37 +2965,14 @@
         "f9615021f4c53153",
         "eb8f8f92045309eb",
         "fb0ce5a010c4673b",
+        "e3daf3f02632f261",
+        "3eb8883ee1d39215",
+        "196fc0257169e5c7",
         "54f90637f3df7c67",
-        "d274ecc400e5f234",
-        "f89a13965a49fb8d",
-        "331bc9c9b525694c",
-        "4164275c18731e00",
-        "81cf7a846f69d955",
-        "e692a1e3ef284676",
-        "68a4408458f71ba8",
-        "85a81d429048d9de",
-        "dc3b7aff1de56e96",
-        "90b2358b362a7e01",
-        "9d0a2700c170f589",
-        "c6b5a8075e9a43a1",
-        "b7fae1a7432d9140",
-        "b571730aa675f21f",
-        "ae0f08b1be8767f1",
-        "1607f27f994972ea",
-        "8ccd09440db90f9e",
-        "22ec9256c02e037d",
-        "e1d7a81f7a13de89",
-        "201a6571deabda3a",
-        "568363886a26ccaa",
-        "6402839af13c023e",
-        "650bd4274fb9ad68",
-        "72bdcd42aa456223",
-        "624f3f30f1f054af",
-        "e2915b4a5b183d9e",
-        "ecfc9328b084bc57",
-        "3906d37036973203",
-        "bca6b0de078b5c31",
-        "ea02baae83fcc0b7",
+        "38e250c9dcebb48a",
+        "94353cdf53ea3ae6",
+        "68b76519c724ef6d",
+        "7727e9d22172a92b",
         "1e69e32aec55a4f4",
         "8429c6ce2b3f10ad",
         "95708edb84f0f18c",
@@ -3023,18 +2997,18 @@
     {
       "company_id": "thermo_fisher",
       "company": "Thermo Fisher Scientific",
-      "item_count": 191,
-      "selected_count": 17,
+      "item_count": 193,
+      "selected_count": 20,
       "high_relevance_count": 3,
       "source_count": 12,
-      "latest_activity": "2026-12-06",
+      "latest_activity": "2026-12-08",
       "event_mix": {
-        "corporate_strategy": 100,
-        "clinical_regulatory": 20,
+        "clinical_regulatory": 26,
+        "corporate_strategy": 95,
         "regional_expansion": 4,
         "partnership_deal": 14,
-        "market_activity": 28,
         "product_platform": 20,
+        "market_activity": 29,
         "quality_supply": 3,
         "target_therapy": 2
       },
@@ -3075,67 +3049,73 @@
       "top_actions": [
         {
           "label": "归档观察",
-          "count": 125
+          "count": 118
         },
         {
           "label": "竞品对比",
-          "count": 66
+          "count": 75
         }
       ],
       "item_ids": [
+        "a5db035fca313d81",
+        "8f7338322498875f",
+        "06ac8533255c91bc",
+        "3a29061e1ec65a34",
+        "803767c0fdd16006",
+        "2d1e64ff0d7cddac",
+        "74762b2197d20992",
         "7609e3997f4dbe3a",
         "a1dab1b9c1c2158b",
-        "690bf8858258676b",
         "bd98dc3bd3f19c00",
+        "9f78f6e90e3853a2",
         "092e51d340a51e3b",
         "159ddfe8aa82c7a5",
         "012f554dd207fc9f",
         "63de86681cfdbe01",
-        "f2509babd72ff4ba",
-        "d8049f532ae1fa85",
+        "fb914e29c7e0a07f",
+        "5e1a69a7e0281fd2",
         "d85c2e1cd280eabc",
-        "49581364e5d75c56",
-        "c6968c85d83567ac",
+        "672e2392daf1430e",
+        "a827404ea90b231c",
         "e87bd1be6e2704fb",
-        "52b20c334d8c0c46",
         "c2488bdee426fa30",
-        "62cdf30cc1683c7c",
-        "02b6ecafb378c7f3",
+        "b3f791a4b4f69b83",
+        "98f945223247ef0c",
         "505b1188ff93bdfc",
-        "349e155aaceb7c36",
         "11b355fb26f85755",
         "8c29fc319a30f11a",
-        "610d604e33eb760c",
+        "349e155aaceb7c36",
         "ae19ca0a56821c0d",
+        "219d86bf4ca7bf31",
         "956cb77fe049d04d",
         "19685cc2bc38bd5c",
-        "a8e21d0a75acb585",
         "af39a93cb986eadb",
         "a0952d3d8e75d85f",
         "98167e9849407d44",
-        "09cce4450e132cdd",
+        "091150a92f68c143",
         "f4f9d1d4a33c2008",
         "701d4f1b8a1531ce",
         "cb078f386080d8a5",
         "cbe24d40acb788cc",
         "b28f51b9c48a5e00",
-        "e3164ee58332f899",
+        "d74c7d22a6a270b8",
         "0cf2f0ece131b9fd",
+        "7cc867b047d085ff",
         "a4030c826c9ccc48",
-        "b6fbf5ad60d06515",
         "cf75710abcba3167",
         "ad979f4b95c1d64a",
         "ca9a12a76904d269",
         "a3197f15a87030be",
         "fb69165a87bda494",
         "131d4a7b4862b714",
+        "17cea9a6ade31a25",
         "9f290331372bc372",
         "167aee8eb149d719",
         "acac2e0df8729694",
         "11cca23a7e1b876f",
         "8890381fcd577413",
         "1d9acc62f2727284",
-        "1a9352b7a5ce5b47",
+        "b938c15ed34042b2",
         "582065eb919118da",
         "2cedb316bfdb9eae",
         "a1bf68f719ccec24",
@@ -3143,11 +3123,9 @@
         "3593df14b3020015",
         "ccf70ca08b9c7c02",
         "766324d0e4f370a9",
-        "15b018c0171675aa",
         "e51704c79e559fa3",
         "e476af95d26bca45",
         "d4691a3620a263c5",
-        "238338943c7ac3d8",
         "31e4752ad926aecc",
         "d263b24dfbc7bd9b",
         "28a8be58ce025ff8",
@@ -3155,7 +3133,6 @@
         "885c687d3ce4c1e8",
         "8a43d639c3139af5",
         "968af1f9bc0dac7a",
-        "46aa56795a58c92b",
         "f24530d3b14c4c87",
         "32ee15bbbef0e81c",
         "ba17fbae5de93924",
@@ -3168,18 +3145,18 @@
         "2cf3d039631b0f31",
         "48f7f3dde5058c8a",
         "2cd35c35cd8d7fb9",
+        "aeb808056b5cf9cd",
         "1d932931a5fc7db4",
         "4f45c9343a6fa8cd",
-        "6009c9ce63ef9ccc",
         "fa4e8f0b03230615",
+        "6009c9ce63ef9ccc",
+        "2f81c7e397a52389",
         "5032b8d16b65689e",
         "4e6a08a52efe2bd8",
         "6321bf299bd33313",
-        "6bdbd667abbff872",
         "16dabcbd19592cc3",
         "f9a588017512e152",
         "9a05a779b8680adf",
-        "67af7b13ebcd11d3",
         "b476365679350e61",
         "82f51fafd283f77c",
         "a903646019fefd13",
@@ -3201,9 +3178,9 @@
         "7ea2e6160997106d",
         "2345bdd3bb0031df",
         "afb937be8b4808ef",
-        "2f41c1f555506f85",
+        "02c1e5f517def4c7",
+        "f570953e4ebb22f5",
         "24e5af6e7ee07eb5",
-        "651eb516e5df0382",
         "532b9118e8c1c950",
         "96d9060edf52ea8a",
         "a0a4b840dd549058",
@@ -3218,7 +3195,6 @@
         "c78397d6835ee594",
         "9c2ca4836ff411a0",
         "223d59d54e74bcc6",
-        "6b150544ffb7c802",
         "6ed0dc99eb1a86fc",
         "d32b251c0a305827",
         "a0a33b843c41afc0",
@@ -3255,7 +3231,6 @@
         "933edb1ae44f3abf",
         "c0151a70d9b59d60",
         "f733dae8abf1cdf3",
-        "08d8ea80364da66a",
         "fd782f0367da70f3",
         "c9b5e1f19d82ea92",
         "6646b5383531aac3",
@@ -3271,6 +3246,7 @@
         "47c5d5b947fd1887",
         "52bc4e2bf1723dce",
         "b386f9663b1e7d56",
+        "ea58558d6ab7d92a",
         "ec2bbfae213f8658",
         "05fe9e2c7a6a73b4",
         "8bbba24e3bef089a"
@@ -3280,14 +3256,14 @@
       "company_id": "merck_life_science",
       "company": "Merck KGaA Life Science / MilliporeSigma",
       "item_count": 61,
-      "selected_count": 5,
+      "selected_count": 4,
       "high_relevance_count": 3,
       "source_count": 12,
-      "latest_activity": "2026-12-04",
+      "latest_activity": "2026-12-07",
       "event_mix": {
-        "clinical_regulatory": 10,
-        "partnership_deal": 18,
-        "corporate_strategy": 24,
+        "clinical_regulatory": 15,
+        "corporate_strategy": 20,
+        "partnership_deal": 17,
         "regional_expansion": 4,
         "market_activity": 1,
         "quality_supply": 1,
@@ -3296,15 +3272,11 @@
       "top_topics": [
         {
           "label": "生物工艺",
-          "count": 6
-        },
-        {
-          "label": "细胞培养 / 培养基",
-          "count": 2
+          "count": 5
         },
         {
           "label": "ADC",
-          "count": 1
+          "count": 2
         },
         {
           "label": "CRO / CDMO 服务",
@@ -3317,30 +3289,36 @@
         {
           "label": "检测试剂盒",
           "count": 1
+        },
+        {
+          "label": "细胞培养 / 培养基",
+          "count": 1
         }
       ],
       "top_actions": [
         {
           "label": "竞品对比",
-          "count": 39
+          "count": 41
         },
         {
           "label": "归档观察",
-          "count": 22
+          "count": 20
         }
       ],
       "item_ids": [
-        "7bc6364e1d1b6de6",
+        "44a716223d25007f",
+        "186915a46df67981",
+        "fc074af1bb67a56d",
+        "8c4a0e8840bdb743",
+        "753bc22be5156409",
+        "fdb05fcb27516931",
+        "6a3b846a57eb77f7",
+        "6fe79eb42ba17832",
         "333d9dc4d4693020",
+        "7bc6364e1d1b6de6",
         "03106525d0cdd2a5",
         "f95a9e87ce676178",
-        "b54d11c677bcec5b",
-        "047780dbf3f11f0f",
-        "96ba06b2e2b28296",
-        "7b1a764b08a4b885",
-        "ed620bbeb4dfc691",
         "cecbb4635f11a645",
-        "a081a3807c4adcef",
         "550175e2dfa22589",
         "15b30aa743275cf5",
         "64b8a0d9fa88e711",
@@ -3349,13 +3327,9 @@
         "7072298b3f9d1ed3",
         "b81650cb6bdd277f",
         "c879a9d675900227",
-        "7d48e39326334347",
-        "e9b6f59389c9a411",
         "2d9c7630d9209aa2",
-        "5eef0c9183919f7f",
+        "e9b6f59389c9a411",
         "0b86b333c51c6378",
-        "fcc5576d360bf01c",
-        "6a3b846a57eb77f7",
         "195820b97b50dc74",
         "7af47eaef9a46353",
         "35654b3fd7ef5abe",
@@ -3365,6 +3339,7 @@
         "df61f221939fc8a9",
         "cbb60b8760d1f3d1",
         "d4b61781fa0a4ed0",
+        "407c832eb98b98b5",
         "8827b169700a33b8",
         "6b61e30850dac4fc",
         "7ab956561fa0c685",
@@ -3376,42 +3351,42 @@
         "2cd52295ce407ad0",
         "eaa77bb374ce5556",
         "5b959107fdb8fd7a",
-        "cbc323d39fa3a55f",
+        "ec59c336be089cb0",
         "63e45022cb500185",
         "93ed02ed5130603a",
         "62dd512147c72953",
         "3d81783efddcfe78",
         "291108e131fd62d4",
         "7b5fe4f5b92149f4",
-        "a84afeea2c54172a",
+        "8c6a429c7e59c0f1",
         "1475cfb546b551a9",
         "63f22098ddc9085c",
         "2940f3aabe02fdd1",
         "e68702d80efc6d4d",
         "96608465529279dd",
         "14556b6da060525e",
+        "724bb0a5822dcdd5",
         "2a0e6b70bb7d2dc0"
       ]
     },
     {
       "company_id": "sartorius",
       "company": "Sartorius / Sartorius Stedim Biotech",
-      "item_count": 39,
-      "selected_count": 2,
-      "high_relevance_count": 1,
+      "item_count": 26,
+      "selected_count": 4,
+      "high_relevance_count": 2,
       "source_count": 4,
-      "latest_activity": "2026-11-24",
+      "latest_activity": "2026-12-08",
       "event_mix": {
-        "corporate_strategy": 12,
-        "product_platform": 3,
-        "partnership_deal": 3,
-        "target_therapy": 1,
-        "market_activity": 20
+        "product_platform": 6,
+        "partnership_deal": 4,
+        "corporate_strategy": 14,
+        "target_therapy": 2
       },
       "top_topics": [
         {
           "label": "生物工艺",
-          "count": 4
+          "count": 7
         },
         {
           "label": "细胞培养 / 培养基",
@@ -3430,21 +3405,27 @@
           "count": 1
         },
         {
-          "label": "流式 / 细胞分析",
+          "label": "细胞治疗",
           "count": 1
         }
       ],
       "top_actions": [
         {
-          "label": "归档观察",
-          "count": 26
+          "label": "竞品对比",
+          "count": 16
         },
         {
-          "label": "竞品对比",
-          "count": 13
+          "label": "归档观察",
+          "count": 10
         }
       ],
       "item_ids": [
+        "6f95d0a9af0051e3",
+        "a63a8fdabbad0528",
+        "384d7a8ad81faf20",
+        "eedf0adec84f203d",
+        "8087e8b4020c56c7",
+        "5bab03c2bf8ffb79",
         "9e9f7f6612ebd0bf",
         "cf98d8aac08cfcca",
         "4f587201b66ce2af",
@@ -3454,6 +3435,7 @@
         "1062836b8f65d374",
         "5752c012482015b3",
         "5bf7086b55d9de5a",
+        "974a0bcf863eb169",
         "74809f0725504326",
         "a9e3501904943dc6",
         "04ad310f661261f5",
@@ -3462,28 +3444,8 @@
         "03dba3431c4f0ea5",
         "8f6273743197f8ef",
         "e19349f9cc45f6ce",
-        "37834b02a6d3560f",
         "e1a1e92827ff65aa",
-        "21b5b68e9636977d",
-        "b5ea63c3328d336f",
-        "cbb5439854768428",
-        "1458724ab3e07d5e",
-        "9878919589d47789",
-        "b44c358b5a50148f",
-        "c989127c9590f284",
-        "41840d96f7504eb1",
-        "acfad610b69e8665",
-        "f9f55377458a5990",
-        "01ff0c4f03ded4bb",
-        "54941979d3c07cea",
-        "f6ca4140bbc47d42",
-        "217b2719759a7067",
-        "831fa1b9ee1091ed",
-        "7c787d4204522a07",
-        "be3141819871a4e4",
-        "b043840c0e93c65e",
-        "c22c8a94b18fa225",
-        "570187f15722783e"
+        "c48f3c979a95c0fa"
       ]
     },
     {
@@ -3554,8 +3516,8 @@
         "ffef74841b2c7706",
         "d900a8b6352f49b3",
         "338181cb3d62d541",
-        "bb71fa7c550a228f",
         "85fdfd859c182389",
+        "9c7a9556b725c96d",
         "236d9067fd76d2da",
         "d29dee7bdca697aa",
         "d82246a33615a4eb",
@@ -3599,24 +3561,24 @@
     {
       "company_id": "abcam",
       "company": "Abcam",
-      "item_count": 39,
+      "item_count": 40,
       "selected_count": 0,
       "high_relevance_count": 3,
       "source_count": 6,
       "latest_activity": "2026-10-13",
       "event_mix": {
         "target_therapy": 9,
-        "market_activity": 2,
+        "market_activity": 3,
         "partnership_deal": 8,
-        "product_platform": 6,
-        "corporate_strategy": 8,
+        "product_platform": 7,
         "clinical_regulatory": 4,
+        "corporate_strategy": 7,
         "regional_expansion": 2
       },
       "top_topics": [
         {
           "label": "抗体",
-          "count": 6
+          "count": 7
         },
         {
           "label": "CAR-T",
@@ -3624,6 +3586,10 @@
         },
         {
           "label": "TROP2",
+          "count": 1
+        },
+        {
+          "label": "伴随诊断 / 生物标志物",
           "count": 1
         },
         {
@@ -3638,7 +3604,7 @@
         },
         {
           "label": "竞品对比",
-          "count": 17
+          "count": 18
         }
       ],
       "item_ids": [
@@ -3650,11 +3616,11 @@
         "21405821320b9edd",
         "3db36f4652f58f97",
         "39a01129a09ac0b6",
+        "ad9db677f572c83a",
         "bf4f2e275594a361",
         "07f76b5e43a912b9",
         "ada661b8a757522b",
         "a63ec04f958aa9da",
-        "b2aff62189364889",
         "dfa4d4f9280ccb4a",
         "34a3e6c513523bf0",
         "1d7ce662f8ea8e0e",
@@ -3665,7 +3631,10 @@
         "571c4b7363c62081",
         "45f33b41f1b8d653",
         "34bc910d7a719bc4",
+        "b48b74c7a21652e8",
+        "8cbc4ada5dee2a89",
         "a8fe3a9b3776945a",
+        "f9bdc8d2cfe65733",
         "0cb10256bf66dd95",
         "2c2ae7a2fb1f7cc8",
         "a3d380ee489429c4",
@@ -3675,30 +3644,28 @@
         "29b236376e694e18",
         "4fb38a06496bf10c",
         "53f124b5389f2c1f",
-        "7d6004076602dbe4",
         "b3eb4cdff72bee67",
         "be76fdf189428df9",
         "0a8ecf7c8baa1337",
-        "6fa3129419ea30f2",
-        "ec1dfb3cd22e29da"
+        "6fa3129419ea30f2"
       ]
     },
     {
       "company_id": "promega",
       "company": "Promega",
-      "item_count": 70,
+      "item_count": 71,
       "selected_count": 2,
-      "high_relevance_count": 5,
+      "high_relevance_count": 4,
       "source_count": 7,
       "latest_activity": "2026-12-1",
       "event_mix": {
         "target_therapy": 19,
         "market_activity": 3,
-        "corporate_strategy": 23,
+        "corporate_strategy": 24,
         "partnership_deal": 8,
-        "clinical_regulatory": 8,
+        "clinical_regulatory": 7,
         "product_platform": 8,
-        "regional_expansion": 1
+        "regional_expansion": 2
       },
       "top_topics": [
         {
@@ -3714,10 +3681,6 @@
           "count": 3
         },
         {
-          "label": "检测试剂盒",
-          "count": 2
-        },
-        {
           "label": "AAV / 病毒载体",
           "count": 1
         },
@@ -3730,6 +3693,10 @@
           "count": 1
         },
         {
+          "label": "检测试剂盒",
+          "count": 1
+        },
+        {
           "label": "细胞因子",
           "count": 1
         }
@@ -3737,7 +3704,7 @@
       "top_actions": [
         {
           "label": "归档观察",
-          "count": 48
+          "count": 49
         },
         {
           "label": "竞品对比",
@@ -3754,8 +3721,8 @@
         "bf567633efc65b56",
         "b17610b57c6be37c",
         "6ce9fb7b29e410cc",
-        "0aaca4d54f443abd",
         "3ed647a065226775",
+        "0aaca4d54f443abd",
         "d9f7267cd20e4607",
         "27819e022be88b4f",
         "a089b2dd407cc24b",
@@ -3772,8 +3739,9 @@
         "803a8c148ee9fb4b",
         "0b25ce13efdd9181",
         "3e43d427e3d10921",
-        "0e57e7cdf46cecea",
+        "0cf81dc849797ef9",
         "ccaec412fb1ab662",
+        "e4a081f8ee5b69d6",
         "221691b9a1504046",
         "a1eadfaffccb3982",
         "44931420bb7ff742",
@@ -3808,10 +3776,10 @@
         "2a0e6b70bb7d2dc0",
         "b303585f3a2a9daa",
         "9c553220e72da645",
-        "1db795f8e19474f8",
+        "78f2a301979bdc9e",
+        "d7361d4e7b8ed6e2",
         "d37b444ee8a0370b",
         "6375037883ba89be",
-        "f30b958a40542c9e",
         "1974511209cd1dfd",
         "c223a9f24df5f0b4",
         "30eaf8e922d8f27e"
@@ -3857,16 +3825,17 @@
     {
       "company_id": "bd_biosciences",
       "company": "BD Biosciences",
-      "item_count": 67,
-      "selected_count": 2,
+      "item_count": 66,
+      "selected_count": 1,
       "high_relevance_count": 0,
       "source_count": 4,
-      "latest_activity": "2026-12-03",
+      "latest_activity": "2026-11-30",
       "event_mix": {
-        "corporate_strategy": 31,
-        "market_activity": 3,
+        "corporate_strategy": 30,
         "product_platform": 31,
-        "clinical_regulatory": 2
+        "partnership_deal": 1,
+        "clinical_regulatory": 2,
+        "market_activity": 2
       },
       "top_topics": [
         {
@@ -3881,7 +3850,7 @@
       "top_actions": [
         {
           "label": "归档观察",
-          "count": 56
+          "count": 55
         },
         {
           "label": "竞品对比",
@@ -3889,10 +3858,8 @@
         }
       ],
       "item_ids": [
-        "14bfe63810c85e88",
         "5e575880288ea487",
         "9d7c78a3ff3494b6",
-        "1d3c2725b9b339ec",
         "ec3214b4d6aa23e6",
         "aa8ee23f0bc4ceaa",
         "fce4ecffe36f425b",
@@ -3900,7 +3867,9 @@
         "dab1f884c855cebe",
         "a992e13f06838874",
         "34acb7a13a7bfd95",
+        "64efcfe22d60e4a9",
         "0602a5a798ea948e",
+        "0fda8259e28eea62",
         "27b5f4b776b1acfc",
         "e7786dab9c60182a",
         "1498191f4fde308f",
@@ -3912,7 +3881,6 @@
         "fcad6a795a09d84d",
         "6f018ad55bfb4aa4",
         "e97df31090a383e7",
-        "cf408f85628f5039",
         "a6e8ad616372b2ab",
         "279107d5d063eef2",
         "23a6d3c6cc1ab94d",
@@ -3974,7 +3942,7 @@
     {
       "company_id": "stemcell_technologies",
       "company": "STEMCELL Technologies",
-      "item_count": 13,
+      "item_count": 12,
       "selected_count": 1,
       "high_relevance_count": 0,
       "source_count": 3,
@@ -3982,8 +3950,8 @@
       "event_mix": {
         "product_platform": 1,
         "target_therapy": 1,
-        "market_activity": 10,
-        "quality_supply": 1
+        "quality_supply": 1,
+        "market_activity": 9
       },
       "top_topics": [
         {
@@ -4002,13 +3970,12 @@
         },
         {
           "label": "归档观察",
-          "count": 5
+          "count": 4
         }
       ],
       "item_ids": [
         "d45769d3bead120d",
         "74385e85ba70712e",
-        "56bea0e51e436227",
         "411e8520e5b8256c",
         "98c140525563b09c",
         "0d4166b974c394be",
@@ -4190,7 +4157,7 @@
     {
       "company_id": "cytiva",
       "company": "Cytiva / 思拓凡",
-      "item_count": 115,
+      "item_count": 114,
       "selected_count": 1,
       "high_relevance_count": 12,
       "source_count": 6,
@@ -4198,7 +4165,7 @@
       "event_mix": {
         "regional_expansion": 5,
         "product_platform": 17,
-        "corporate_strategy": 35,
+        "corporate_strategy": 34,
         "partnership_deal": 10,
         "clinical_regulatory": 10,
         "target_therapy": 7,
@@ -4246,7 +4213,7 @@
         },
         {
           "label": "归档观察",
-          "count": 38
+          "count": 37
         }
       ],
       "item_ids": [
@@ -4256,6 +4223,7 @@
         "d1ad134889867fe8",
         "48a15b2d1c6bd087",
         "04a26e762be603b1",
+        "4ab53e792234eef1",
         "11bf8a1e3fb010e8",
         "99f2eac9fffcc2a4",
         "f964a93893d170ce",
@@ -4263,7 +4231,6 @@
         "826a2d6065e8d793",
         "1d92fbd027a5daf9",
         "0eddaf46e4ac7139",
-        "f8e657fb97f18acb",
         "b8754e1bf51c4d54",
         "389eb954ab1917dd",
         "3793af0aea5bc25c",
@@ -4304,7 +4271,6 @@
         "15d00ad00a6a0fbe",
         "03bf97d94dbdf843",
         "71a7f1600d072129",
-        "e823dbf27566b74a",
         "5ae29a1066ab438f",
         "a16e876139393dad",
         "899c2efd91fb237e",
@@ -4338,6 +4304,7 @@
         "08304d0b2f95b971",
         "d85ac4b9fe3016c1",
         "9270e937508baed9",
+        "367611570f76049a",
         "2a34a40a8c6a4821",
         "4bf5af7473709109",
         "e6ee0cec1fa3dd3c",
@@ -4363,20 +4330,19 @@
         "648cf8ae3b6a141a",
         "fe638e77091acf4f",
         "2d8254719b3e2404",
-        "23ddb49d9fb177f9",
-        "76c32857c9b4fa0a"
+        "23ddb49d9fb177f9"
       ]
     },
     {
       "company_id": "fujifilm_wako",
       "company": "FUJIFILM Wako Pure Chemical / 富士胶片和光纯药",
-      "item_count": 35,
-      "selected_count": 10,
+      "item_count": 34,
+      "selected_count": 9,
       "high_relevance_count": 1,
       "source_count": 4,
-      "latest_activity": "2026-11-19",
+      "latest_activity": "2026-12-08",
       "event_mix": {
-        "market_activity": 11,
+        "market_activity": 10,
         "product_platform": 16,
         "clinical_regulatory": 2,
         "partnership_deal": 4,
@@ -4407,7 +4373,7 @@
       "top_actions": [
         {
           "label": "竞品对比",
-          "count": 19
+          "count": 18
         },
         {
           "label": "归档观察",
@@ -4415,12 +4381,11 @@
         }
       ],
       "item_ids": [
+        "7e2834cd591ee25b",
         "4c6e723f9fd1058d",
         "daf1cc43685fca88",
         "e2f573feaccc31e1",
         "a20e147e821ecb26",
-        "fc4b427df842a831",
-        "bb07d9a2e0823782",
         "c412e9e611c94bf1",
         "080ad53d0beb76de",
         "07c6f3d6dd684a13",
@@ -4532,20 +4497,20 @@
     {
       "company_id": "proteintech",
       "company": "Proteintech",
-      "item_count": 3,
+      "item_count": 2,
       "selected_count": 0,
       "high_relevance_count": 0,
       "source_count": 1,
       "latest_activity": "2026-10-14",
       "event_mix": {
-        "product_platform": 2,
+        "product_platform": 1,
         "partnership_deal": 1
       },
       "top_topics": [],
       "top_actions": [
         {
           "label": "归档观察",
-          "count": 2
+          "count": 1
         },
         {
           "label": "竞品对比",
@@ -4554,8 +4519,7 @@
       ],
       "item_ids": [
         "0d4e52b9391de772",
-        "142d015fc9637fd8",
-        "4eec9b1c48aee0a7"
+        "142d015fc9637fd8"
       ]
     },
     {
@@ -4587,59 +4551,56 @@
     {
       "company_id": "sigma_aldrich",
       "company": "Sigma-Aldrich",
-      "item_count": 9,
-      "selected_count": 1,
+      "item_count": 6,
+      "selected_count": 0,
       "high_relevance_count": 0,
       "source_count": 4,
-      "latest_activity": "2026-12-03",
+      "latest_activity": "2026-12-06",
       "event_mix": {
-        "corporate_strategy": 8,
+        "corporate_strategy": 5,
         "partnership_deal": 1
       },
       "top_topics": [
         {
           "label": "细胞培养 / 培养基",
-          "count": 2
+          "count": 1
         }
       ],
       "top_actions": [
         {
           "label": "归档观察",
-          "count": 6
+          "count": 4
         },
         {
           "label": "竞品对比",
-          "count": 3
+          "count": 2
         }
       ],
       "item_ids": [
-        "047780dbf3f11f0f",
-        "7b1a764b08a4b885",
-        "ed620bbeb4dfc691",
-        "7d48e39326334347",
-        "e9b6f59389c9a411",
+        "6fe79eb42ba17832",
         "2d9c7630d9209aa2",
+        "e9b6f59389c9a411",
         "2cd52295ce407ad0",
         "93ed02ed5130603a",
-        "a84afeea2c54172a"
+        "724bb0a5822dcdd5"
       ]
     },
     {
       "company_id": "biotechne",
       "company": "Bio-Techne",
-      "item_count": 84,
-      "selected_count": 8,
+      "item_count": 83,
+      "selected_count": 7,
       "high_relevance_count": 2,
       "source_count": 12,
-      "latest_activity": "2026-12-04",
+      "latest_activity": "2026-12-06",
       "event_mix": {
-        "partnership_deal": 31,
-        "corporate_strategy": 14,
         "product_platform": 22,
+        "partnership_deal": 29,
+        "corporate_strategy": 14,
         "clinical_regulatory": 2,
-        "market_activity": 9,
-        "quality_supply": 2,
-        "target_therapy": 4
+        "market_activity": 10,
+        "quality_supply": 1,
+        "target_therapy": 5
       },
       "top_topics": [
         {
@@ -4667,6 +4628,10 @@
           "count": 1
         },
         {
+          "label": "细胞系 / 工程细胞",
+          "count": 1
+        },
+        {
           "label": "重组蛋白 / 靶点蛋白",
           "count": 1
         }
@@ -4674,7 +4639,7 @@
       "top_actions": [
         {
           "label": "竞品对比",
-          "count": 45
+          "count": 44
         },
         {
           "label": "归档观察",
@@ -4682,29 +4647,27 @@
         }
       ],
       "item_ids": [
+        "922a9d8e9c8b0397",
         "03106525d0cdd2a5",
+        "90d43203571c7dc0",
         "6d808f37adc72803",
         "56a968aae6639738",
         "ede62803acfadae1",
         "c9af59e6b860ecf5",
-        "b54d11c677bcec5b",
         "88615bf2915bb030",
-        "83a3bea4732fdc72",
-        "96ba06b2e2b28296",
         "cecbb4635f11a645",
-        "a081a3807c4adcef",
         "550175e2dfa22589",
         "24eb2aecf4149d54",
         "15b30aa743275cf5",
-        "097f41fa7c67f9fc",
+        "3cfe1a964a2816e2",
         "4ed10b0e9b0a0f81",
         "43a7fad3a3f4f6c9",
         "92e6ee8df6428fb0",
         "c2816e815f53da21",
-        "577b44348947ae4b",
         "7a970a3ee5c5e75e",
         "44887032a195c253",
         "e2b1e4b626bbd351",
+        "407c832eb98b98b5",
         "8827b169700a33b8",
         "7ab956561fa0c685",
         "419dc0452d90ae65",
@@ -4721,20 +4684,20 @@
         "5ae83bf543e3bc12",
         "eaa77bb374ce5556",
         "5b959107fdb8fd7a",
+        "ec59c336be089cb0",
         "63e45022cb500185",
         "93ed02ed5130603a",
         "62dd512147c72953",
         "439433ef70682802",
         "3d81783efddcfe78",
-        "2fd73ca8ee8e5240",
-        "291108e131fd62d4",
         "cd3b086221dbc289",
+        "291108e131fd62d4",
         "7b5fe4f5b92149f4",
         "18eb63f029cccd93",
-        "077650a760f56e84",
         "8e8c22e7a4c8e57a",
         "12bf48b32c0eb4af",
         "2e28b83e8450b561",
+        "4e14ffa23d83f2f9",
         "0e811bd58e19e683",
         "dd4519e24615a015",
         "628afcbd84393fa7",
@@ -4758,6 +4721,7 @@
         "2da2c43efafb67bf",
         "cb4e3c31c35ce4f1",
         "f2fffc89f5371e20",
+        "0b4f9a1378bc34c1",
         "e2559a4ba0a5bf07",
         "0c35cfc035759480",
         "2a1bc5e5d29b1095",
@@ -4784,16 +4748,16 @@
     {
       "company_id": "takeda_pharma",
       "company": "Takeda Pharmaceutical / 武田药品",
-      "item_count": 58,
-      "selected_count": 6,
+      "item_count": 57,
+      "selected_count": 5,
       "high_relevance_count": 17,
-      "source_count": 5,
-      "latest_activity": "2026-12-06",
+      "source_count": 4,
+      "latest_activity": "2026-12-07",
       "event_mix": {
-        "corporate_strategy": 31,
-        "partnership_deal": 5,
-        "regional_expansion": 3,
         "product_platform": 2,
+        "corporate_strategy": 30,
+        "regional_expansion": 4,
+        "partnership_deal": 4,
         "clinical_regulatory": 17
       },
       "top_topics": [
@@ -4805,17 +4769,16 @@
       "top_actions": [
         {
           "label": "客户需求跟进",
-          "count": 58
+          "count": 57
         }
       ],
       "item_ids": [
+        "16f38ba307100f96",
+        "46fdb55111a74552",
         "5adb88319636676e",
         "0c910f26e2c34928",
-        "eb337d67121eb37c",
         "6cff708cf5b0f513",
-        "1b2ad3b6058507d6",
         "bd531e91eb39950b",
-        "8b1b5ae4533d4fe4",
         "49752681e6973f40",
         "1154ebb6dc38fa12",
         "8cf28b7093a46784",
@@ -4824,6 +4787,8 @@
         "2dde9f2e2290d57b",
         "5cebd1fb2adbf4cb",
         "27ca6a6d95a0bddf",
+        "6eb8ab959d5f6263",
+        "78657765e261663b",
         "db8c485291ed0221",
         "130cd299d5eac31b",
         "0bf9f0823e4d9245",
@@ -4837,15 +4802,13 @@
         "1a8d0e39caf9ce89",
         "36e36f7e24ab5929",
         "f665235cd5706f48",
-        "829896d987f2ac5f",
         "acca21c5c60c4eea",
-        "fb431ddd7df03aba",
         "597979ec2d8b6321",
         "f56578bf90bf4c6d",
         "41761eea9c9b3555",
-        "b1a524a30d3d1ec1",
         "bca43d123fd85bbd",
         "c6c58442fc1800d9",
+        "b3e66f1912251e1f",
         "f124d93a6d4bf166",
         "b45ee45d8cf3e7c9",
         "f17159fe19814c35",
@@ -4872,29 +4835,29 @@
     {
       "company_id": "astellas_pharma",
       "company": "Astellas Pharma / 安斯泰来制药",
-      "item_count": 70,
-      "selected_count": 7,
-      "high_relevance_count": 9,
-      "source_count": 6,
-      "latest_activity": "2026-12-05",
+      "item_count": 72,
+      "selected_count": 9,
+      "high_relevance_count": 10,
+      "source_count": 8,
+      "latest_activity": "2026-12-07",
       "event_mix": {
-        "partnership_deal": 6,
-        "clinical_regulatory": 36,
+        "clinical_regulatory": 37,
         "corporate_strategy": 22,
+        "partnership_deal": 6,
         "product_platform": 1,
-        "regional_expansion": 5
+        "regional_expansion": 6
       },
       "top_topics": [
         {
           "label": "抗体",
+          "count": 3
+        },
+        {
+          "label": "ADC",
           "count": 2
         },
         {
           "label": "Claudin 18.2",
-          "count": 1
-        },
-        {
-          "label": "KRAS",
           "count": 1
         },
         {
@@ -4905,31 +4868,38 @@
       "top_actions": [
         {
           "label": "客户需求跟进",
-          "count": 70
+          "count": 72
         }
       ],
       "item_ids": [
-        "40e00fb7981056e4",
+        "2cf1996a2d56e324",
+        "82924ddb7da33a5d",
+        "86a24bde49899d97",
+        "f678d4423128fdc2",
+        "568cafdff0ef3f2c",
+        "4146aec75c97ecd9",
+        "30e294a938d31177",
+        "77602157205448da",
+        "74fc5813fc003e5e",
         "bb913e74597117e3",
+        "39d865668299dab9",
+        "72c39856d2df5fb1",
         "cd22fbee47a07473",
         "7bda8bd7861ffc73",
         "b4b6fbd5b56567d0",
-        "72c39856d2df5fb1",
-        "39d865668299dab9",
         "9b3505475589be04",
         "def392f8fcb82573",
-        "8f6d1e80ddc6427a",
         "6a9edd950d33a098",
         "1750478992ca4844",
-        "67d40fb516c5daec",
+        "8f6d1e80ddc6427a",
         "d28140be0c435082",
+        "67d40fb516c5daec",
         "45dfc88d4f798d4c",
         "e66dac7af47882da",
+        "762e508322b31b69",
         "5cd8fbc02b7912cc",
         "1cce799401e23a40",
         "e82638aad231704a",
-        "762e508322b31b69",
-        "82924ddb7da33a5d",
         "9e9e208cfb506fba",
         "8d01bc3f698a8cf8",
         "d735f90fcc203e4f",
@@ -4937,30 +4907,25 @@
         "44701c068065736c",
         "e6e3fc174390716b",
         "09098edfc3884169",
-        "db73b24c3b146761",
         "a0ef000c2cad9230",
-        "568cafdff0ef3f2c",
+        "db73b24c3b146761",
         "b6ea2a646889dce1",
         "e6610106b700ca4f",
-        "b482d103fc058bf0",
+        "d2bfabc5d1b282b7",
         "127e248dd97e9ee9",
         "c88ed4eada87e17e",
+        "b482d103fc058bf0",
         "60846dd906a84ac3",
-        "c4075e37394332d5",
-        "8828378cae857731",
-        "f678d4423128fdc2",
-        "5e6eb7a3af17cfa1",
-        "681ec8aeeaf6c3bb",
         "7dd6ec8a8193e19a",
         "5efe20854e6f9b65",
         "640d3d277576f1c6",
+        "f3580f691a17ede2",
         "e4705363c89a294d",
-        "106ebb89a16d22c4",
         "cbcc3ef36925e57b",
+        "106ebb89a16d22c4",
         "ada172abc2771d7f",
         "1b8e5504b199d059",
         "51ef3daf0bb6d624",
-        "fd5025f5e9438dd9",
         "7397f48adfad8ace",
         "7a5a1e0e676122e7",
         "95f1f7823355810b",
@@ -4984,18 +4949,18 @@
     {
       "company_id": "daiichi_sankyo",
       "company": "Daiichi Sankyo / 第一三共",
-      "item_count": 131,
-      "selected_count": 22,
-      "high_relevance_count": 51,
-      "source_count": 6,
+      "item_count": 130,
+      "selected_count": 21,
+      "high_relevance_count": 49,
+      "source_count": 5,
       "latest_activity": "2026-12-07",
       "event_mix": {
-        "clinical_regulatory": 85,
-        "partnership_deal": 5,
-        "corporate_strategy": 32,
-        "regional_expansion": 6,
+        "clinical_regulatory": 84,
+        "corporate_strategy": 30,
+        "regional_expansion": 9,
         "product_platform": 1,
         "target_therapy": 1,
+        "partnership_deal": 4,
         "market_activity": 1
       },
       "top_topics": [
@@ -5005,10 +4970,10 @@
         },
         {
           "label": "ADC",
-          "count": 8
+          "count": 7
         },
         {
-          "label": "PD-1 / PD-L1",
+          "label": "TROP2",
           "count": 4
         },
         {
@@ -5016,7 +4981,7 @@
           "count": 4
         },
         {
-          "label": "TROP2",
+          "label": "PD-1 / PD-L1",
           "count": 3
         },
         {
@@ -5027,73 +4992,71 @@
       "top_actions": [
         {
           "label": "客户需求跟进",
-          "count": 131
+          "count": 130
         }
       ],
       "item_ids": [
-        "e28eb01936684674",
-        "bfc7823db47b1a77",
-        "6f0d2f1c8dfd9ede",
-        "f1ab143426d358ff",
-        "3300451ece549780",
+        "e3cbfd821c964b6a",
+        "bb51f5287bd3d5a5",
+        "7914a12f75164ad1",
+        "1b2419d27bea3b78",
+        "d2d6b24a89f2d381",
+        "53938a5f8b14e750",
+        "cc1c3b41db4c240e",
         "ba35a2da14bdf899",
-        "9ae0b4e11518eb93",
-        "bc0516d4aa7f9675",
         "87dee3d01f3b3475",
+        "6f0d2f1c8dfd9ede",
+        "3300451ece549780",
+        "9ae0b4e11518eb93",
+        "f1ab143426d358ff",
+        "bc0516d4aa7f9675",
         "7f29221662998e04",
-        "cff80000e25359c1",
         "8e69b99caff537f0",
-        "5fe22de536ff814c",
+        "cff80000e25359c1",
         "2032a2b56bfa189d",
         "6b3a02341d44ba8c",
         "f6299ec81fb08231",
         "5db9501848ecac62",
+        "38182da307a39772",
+        "6cb4f29c10ccb4df",
         "4c7f552b661543a4",
         "8816e086f8919ece",
         "b3bab3e854cd2b4c",
-        "38182da307a39772",
-        "6cb4f29c10ccb4df",
         "556afffff2030f9d",
+        "e58f6115a6c7be76",
         "886734892e7b81cc",
         "bbcd5e1c836ba599",
         "647568f3415dfd54",
-        "dc02643d4a8e8ee7",
-        "5670b73d57e7197f",
         "e20ba1b5b1839894",
         "dc7a896111284028",
+        "8569b21a5ac7f013",
         "b407b7130b49b0c6",
         "13c29423510817f7",
-        "bb51f5287bd3d5a5",
         "1663ab4e73f76402",
         "cad5f854126c807b",
-        "ebb34d1e74d8f582",
-        "7b121a6417faee97",
         "7b18f22294c2ee58",
+        "7b121a6417faee97",
+        "ebb34d1e74d8f582",
         "fa92ba38488a9049",
         "0969c3dc53484d88",
         "2a4e7984d8aba9ac",
         "24c2a05821425e69",
         "ff1ee11f60b4ade9",
         "d728958f00c38184",
+        "b85ea776e410ac37",
         "8aa181c17dfa9885",
         "c20d6f6cd3954180",
-        "8f37116af16164df",
         "340a3b1f02b592fa",
-        "1b2419d27bea3b78",
-        "979f352a0f590caf",
-        "882941cf8470e4a3",
+        "8f37116af16164df",
         "0c89b23f8b176ed4",
-        "382dc9baacd56c0a",
+        "882941cf8470e4a3",
+        "979f352a0f590caf",
         "eba121806caefd84",
-        "be0102e5a66bd1fd",
-        "29fc24d3de07cc1c",
         "5d9a18a3ec2b4b6e",
-        "e1f41582ef9e0981",
         "fd70c595e5bfd031",
         "9df668705290b702",
         "e9a6e13c9879e156",
         "5c2869feed0c22fc",
-        "4c98f63c0e8c4ea5",
         "9c4ae254cbaf87a5",
         "b552d1e51e3ca978",
         "3569721a1d379201",
@@ -5126,6 +5089,7 @@
         "a0a4672232044bc3",
         "2581710f7dce847b",
         "e301d7539e5117f2",
+        "e6ec37fb97b4b2fa",
         "55447071ce204025",
         "ac230126d229caa9",
         "c902a6b4a3827ed1",
@@ -5167,17 +5131,17 @@
     {
       "company_id": "eisai",
       "company": "Eisai / 卫材",
-      "item_count": 78,
-      "selected_count": 7,
-      "high_relevance_count": 11,
-      "source_count": 5,
-      "latest_activity": "2026-12-06",
+      "item_count": 76,
+      "selected_count": 8,
+      "high_relevance_count": 10,
+      "source_count": 4,
+      "latest_activity": "2026-12-08",
       "event_mix": {
-        "clinical_regulatory": 31,
         "partnership_deal": 7,
         "corporate_strategy": 27,
-        "product_platform": 6,
-        "regional_expansion": 7
+        "clinical_regulatory": 29,
+        "product_platform": 5,
+        "regional_expansion": 8
       },
       "top_topics": [
         {
@@ -5192,10 +5156,13 @@
       "top_actions": [
         {
           "label": "客户需求跟进",
-          "count": 78
+          "count": 76
         }
       ],
       "item_ids": [
+        "fb6cab8f89b762b1",
+        "6ea3176b95ad45ce",
+        "ef7b9b39bafa7f63",
         "bf510948b25821d0",
         "c00b9e0ca1cb0535",
         "1522e28d5edba4e2",
@@ -5206,15 +5173,15 @@
         "cd91f4b54b542fb4",
         "b402ef6444b9e688",
         "398397b4b3c16072",
-        "15ea89f61174d2f4",
         "b88e283a373784b5",
-        "8973040d691d1700",
+        "15ea89f61174d2f4",
         "d598c3aec9ff2959",
         "2e6ce29dc8d6c720",
         "feb259319eb29705",
         "06b187fa64d4d3b3",
-        "2a4e7984d8aba9ac",
         "6c899eb57f42dd1c",
+        "2a4e7984d8aba9ac",
+        "8e76506e094dc84b",
         "d735f90fcc203e4f",
         "6e4ca1c8819c7355",
         "f1e03146b94312ef",
@@ -5222,19 +5189,14 @@
         "61dd5ae9129d0361",
         "d9964fa1de82619b",
         "bb6f43421e1bed70",
-        "532f3a8ebb3af46e",
-        "9a3419c5fbcf0035",
-        "6d4433cb3155edac",
-        "6808e92c2b805507",
         "4287c683130ffb7d",
         "67d2d9b3fabf48e6",
         "6407eb38396b5726",
-        "7b0b8f8d4c210aba",
         "01d82685d1fe7f82",
         "e7389ec14d36182e",
         "639984b95398890b",
         "cfaa77c27df01fb6",
-        "b69076bc10a61572",
+        "68c6ee0d8f90e4d8",
         "ca073af7e01a1203",
         "2fd90ddb7e2905a6",
         "2129d7ac01e3b1e7",
@@ -5247,6 +5209,7 @@
         "a01571c27caf103b",
         "e52245fcf75cf78e",
         "dc29ecfbea03285d",
+        "4c067491603e2625",
         "b681a63824474164",
         "4c2dca521db9cf6b",
         "e963a69d33131464",
@@ -5254,7 +5217,6 @@
         "d8d301d51c0b09fb",
         "85c18b7e8359a12d",
         "1d5d21128abba461",
-        "5dfdf425addd32d0",
         "f0918ed7ebc633e5",
         "dc1ead3212066064",
         "88a255f65615ec86",
@@ -5282,14 +5244,14 @@
       "item_count": 41,
       "selected_count": 6,
       "high_relevance_count": 4,
-      "source_count": 3,
-      "latest_activity": "2026-12-06",
+      "source_count": 2,
+      "latest_activity": "2026-12-08",
       "event_mix": {
-        "partnership_deal": 2,
         "corporate_strategy": 26,
         "product_platform": 2,
         "clinical_regulatory": 5,
-        "regional_expansion": 6
+        "partnership_deal": 1,
+        "regional_expansion": 7
       },
       "top_topics": [],
       "top_actions": [
@@ -5299,8 +5261,8 @@
         }
       ],
       "item_ids": [
-        "6c52da409f291faf",
-        "5a12ea18834496f2",
+        "af05fb7ac8b52545",
+        "311b62333dc68786",
         "3cc4a2096292ac1e",
         "5cf019746859935d",
         "d17a619ad93a9693",
@@ -5313,10 +5275,10 @@
         "86403ddefabe40a6",
         "dce4a1c48b968a22",
         "b4a70aefd5174092",
+        "cc57db3e23c58459",
         "ad7478d58eac50ad",
         "40436b0e79310ed3",
         "011c3093961f7267",
-        "e6f2326fa987d1ea",
         "955f564d9e55d5e4",
         "d24c19536d756a2e",
         "dcb7ef5ea0960ba6",
@@ -5345,13 +5307,13 @@
     {
       "company_id": "ono_pharma",
       "company": "Ono Pharmaceutical / 小野药品",
-      "item_count": 76,
-      "selected_count": 22,
+      "item_count": 75,
+      "selected_count": 21,
       "high_relevance_count": 24,
-      "source_count": 5,
-      "latest_activity": "2026-12-06",
+      "source_count": 4,
+      "latest_activity": "2026-12-07",
       "event_mix": {
-        "clinical_regulatory": 26,
+        "clinical_regulatory": 25,
         "corporate_strategy": 27,
         "regional_expansion": 7,
         "partnership_deal": 9,
@@ -5372,28 +5334,27 @@
       "top_actions": [
         {
           "label": "客户需求跟进",
-          "count": 76
+          "count": 75
         }
       ],
       "item_ids": [
-        "b6904c4841a3a3f5",
-        "e29b9dda59e7c59c",
+        "83ab431944148a1a",
+        "d1c06bed93127e56",
         "ddcba12edb658988",
+        "e29b9dda59e7c59c",
         "1499e4eb2fe83a62",
         "bbca0419ca5bd69f",
         "3898944ed317305c",
         "4fe24a9edef3637a",
         "fa14ba68c1173b27",
-        "d699be67b207dda5",
         "afd5a64086a3555d",
-        "d873921aa8757278",
         "5ade0b2008a9541c",
         "e4abd02abecfc79f",
         "5c30cc4762e8b750",
         "ffff99a0d37eb5dc",
         "cc167d97e2110689",
-        "5300951a9fbf4dcd",
         "932111e052ce8149",
+        "5300951a9fbf4dcd",
         "7958e71b76ca401e",
         "11baeccd70d46aff",
         "277e2ee47f7125e3",
@@ -5457,15 +5418,15 @@
     {
       "company_id": "shionogi",
       "company": "Shionogi / 盐野义制药",
-      "item_count": 83,
-      "selected_count": 26,
-      "high_relevance_count": 14,
+      "item_count": 84,
+      "selected_count": 29,
+      "high_relevance_count": 17,
       "source_count": 4,
-      "latest_activity": "2026-12-06",
+      "latest_activity": "2026-12-08",
       "event_mix": {
-        "clinical_regulatory": 15,
-        "partnership_deal": 18,
-        "corporate_strategy": 40,
+        "clinical_regulatory": 18,
+        "corporate_strategy": 39,
+        "partnership_deal": 17,
         "regional_expansion": 4,
         "product_platform": 2,
         "market_activity": 4
@@ -5479,10 +5440,15 @@
       "top_actions": [
         {
           "label": "客户需求跟进",
-          "count": 83
+          "count": 84
         }
       ],
       "item_ids": [
+        "144c978ce091082d",
+        "7daf3e0274d2533e",
+        "3572ade1da056f94",
+        "e9c9f2ad3afbe201",
+        "d8ef87445788259d",
         "128e36c27284cc56",
         "f53a74209e830666",
         "b09e1b4fa50b5dc0",
@@ -5496,18 +5462,14 @@
         "e130e2909c418f57",
         "cb47eac120e73dec",
         "d6028a8a5b0eecf9",
-        "80f63cc442d271c6",
         "3efc988d07d13146",
-        "3791e1600eb810d7",
+        "80f63cc442d271c6",
+        "f1ba0c8c1fda2825",
         "b6bd18472203dec9",
-        "a1a5405e3d8d9732",
-        "45a5f2739330ab31",
         "9ce5b52af2138924",
         "4a2bf8a1187118dc",
         "8b6f47d66a687970",
         "2daf265269300138",
-        "9faa762a9c65db2f",
-        "f59436b7fa7b38c6",
         "db0e8c5c1771f6fd",
         "0dc5d4f875517fb2",
         "c3568458f027d423",
@@ -5533,6 +5495,7 @@
         "4c6fe60024eeee0a",
         "2ab128fa799ce6e4",
         "711b6ab39e8b7081",
+        "f66e8125db885270",
         "df85e56a634c6336",
         "744a387401a623f4",
         "f690bf352368b279",
@@ -5562,7 +5525,6 @@
         "62e4df4863a0807c",
         "6bd3fe8c1deac23d",
         "916d010ad31b810b",
-        "2c6096e78c628556",
         "25b350b3fc9a05ce",
         "7b0279979f15f8e0",
         "42f21a677e72f627"
@@ -5573,13 +5535,13 @@
       "company": "Tanabe Pharma / 田边制药",
       "item_count": 40,
       "selected_count": 7,
-      "high_relevance_count": 8,
+      "high_relevance_count": 9,
       "source_count": 2,
       "latest_activity": "2026-12-01",
       "event_mix": {
         "product_platform": 3,
-        "corporate_strategy": 19,
-        "regional_expansion": 9,
+        "corporate_strategy": 20,
+        "regional_expansion": 8,
         "market_activity": 2,
         "partnership_deal": 1,
         "clinical_regulatory": 6
@@ -5587,7 +5549,7 @@
       "top_topics": [
         {
           "label": "抗体",
-          "count": 3
+          "count": 4
         },
         {
           "label": "CD19",
@@ -5616,7 +5578,6 @@
         "4759222d98e4193f",
         "8a27996c93699728",
         "00681a24a496f45c",
-        "35bbac98da01b222",
         "d62d5948e393e31b",
         "6ca47a002ed291d0",
         "4aa3b142ec8120f6",
@@ -5637,14 +5598,15 @@
         "cc1c5beddfb36ed3",
         "a7278476149422ef",
         "d798a3eb839131eb",
+        "43b29670ecfa0aa2",
         "66fa6772312c1294",
         "1c53f5bff359bbd8",
         "819dbaf244d2ca4e",
-        "e12ad7685bcacd5b",
         "f7922cd066bfb4ff",
         "abd6f2ffd4393c3e",
         "2f90b03fc2f4915a",
-        "6dfe01271f3a1916"
+        "6dfe01271f3a1916",
+        "24746a217f6881f9"
       ]
     },
     {
@@ -5652,16 +5614,16 @@
       "company": "JCR Pharmaceuticals / JCR Pharma",
       "item_count": 41,
       "selected_count": 6,
-      "high_relevance_count": 7,
+      "high_relevance_count": 8,
       "source_count": 3,
-      "latest_activity": "2026-12-04",
+      "latest_activity": "2026-12-07",
       "event_mix": {
-        "corporate_strategy": 17,
+        "corporate_strategy": 16,
         "clinical_regulatory": 11,
         "market_activity": 3,
         "regional_expansion": 3,
         "product_platform": 4,
-        "partnership_deal": 3
+        "partnership_deal": 4
       },
       "top_topics": [],
       "top_actions": [
@@ -5671,7 +5633,7 @@
         }
       ],
       "item_ids": [
-        "66d7c2cc7bc193f5",
+        "6ac598fe35f4ec2b",
         "e07906f6d2f3fc75",
         "ae1b5d6c60587fab",
         "5bec5cc3dc466d58",
@@ -5687,7 +5649,6 @@
         "d0e110628f7c69a6",
         "ec1346f629ce70d3",
         "80d1ad3632e29ce1",
-        "9e2d59ceb447c4e2",
         "fc19c069637840fb",
         "18b9f1f6c4c8206d",
         "565a09bd2a35bfe9",
@@ -5706,6 +5667,7 @@
         "0e35cead610af0fc",
         "1d14672887682f6a",
         "215e0d602eaeb125",
+        "8876c76bb1b929b7",
         "581a063ce74cc83d",
         "3627f53c47e77c14",
         "ec5cd9d5fa6b126e",
@@ -5721,13 +5683,13 @@
       "selected_count": 1,
       "high_relevance_count": 1,
       "source_count": 4,
-      "latest_activity": "2026-12-06",
+      "latest_activity": "2026-12-08",
       "event_mix": {
+        "partnership_deal": 6,
         "corporate_strategy": 51,
         "clinical_regulatory": 8,
         "target_therapy": 9,
-        "partnership_deal": 5,
-        "regional_expansion": 6,
+        "regional_expansion": 5,
         "market_activity": 5
       },
       "top_topics": [
@@ -5747,6 +5709,7 @@
         }
       ],
       "item_ids": [
+        "89c673b51bd26ad8",
         "5512ccc41fb9445f",
         "e5e5d0a8725ca84a",
         "70110eec22e20559",
@@ -5789,7 +5752,6 @@
         "2453004e7d3ca6ad",
         "e1bf95ae7b729507",
         "69f5eeb149894ea1",
-        "2649363521ecec2b",
         "cabdd48d52bc8cce",
         "4228ead795a762c6",
         "e5748f4abc689efd",
@@ -5836,36 +5798,41 @@
     {
       "company_id": "kaken_pharma",
       "company": "Kaken Pharmaceutical / 科研制药",
-      "item_count": 29,
+      "item_count": 32,
       "selected_count": 4,
-      "high_relevance_count": 8,
+      "high_relevance_count": 7,
       "source_count": 2,
-      "latest_activity": "2026-12-04",
+      "latest_activity": "2026-12-08",
       "event_mix": {
-        "corporate_strategy": 12,
+        "regional_expansion": 7,
+        "partnership_deal": 1,
+        "corporate_strategy": 13,
         "product_platform": 3,
-        "clinical_regulatory": 8,
-        "regional_expansion": 5,
+        "clinical_regulatory": 7,
         "market_activity": 1
       },
       "top_topics": [],
       "top_actions": [
         {
           "label": "客户需求跟进",
-          "count": 29
+          "count": 32
         }
       ],
       "item_ids": [
-        "8fa24fbd74bb7801",
+        "f8b1f7b61a414a05",
+        "a4182d117a7be3aa",
+        "6d07b57689e7f218",
+        "4977570bf7c21e65",
         "7315a58e23f899ab",
-        "f36cce06c5c8ad48",
         "05486ab54b09dfc1",
+        "f36cce06c5c8ad48",
         "c1466bbd2b8ddc10",
         "299c33cb067bec1a",
         "d1383456babd7291",
         "41675278add698ff",
         "9e9c8f1a2e1f1814",
         "858934f63c9083bb",
+        "de579c53f7bfb749",
         "3d3bf959622e0793",
         "3c087212c46f91f2",
         "30f77a0d2435f163",
@@ -5879,7 +5846,6 @@
         "728c82a85f683cb4",
         "5e7891e69fcc6c1a",
         "5350a33813274758",
-        "c624c712386ddf59",
         "118e43942bf27985",
         "6e184046a20c1a92",
         "b3c7bf56f788142f",
@@ -5890,42 +5856,47 @@
     {
       "company_id": "kissei_pharma",
       "company": "Kissei Pharmaceutical / Kissei药品工业",
-      "item_count": 48,
+      "item_count": 47,
       "selected_count": 6,
-      "high_relevance_count": 6,
+      "high_relevance_count": 5,
       "source_count": 3,
-      "latest_activity": "2026-12-04",
+      "latest_activity": "2026-12-08",
       "event_mix": {
-        "corporate_strategy": 24,
-        "regional_expansion": 13,
-        "clinical_regulatory": 6,
+        "corporate_strategy": 28,
+        "clinical_regulatory": 5,
+        "regional_expansion": 10,
         "partnership_deal": 2,
-        "product_platform": 1,
         "market_activity": 2
       },
       "top_topics": [],
       "top_actions": [
         {
           "label": "客户需求跟进",
-          "count": 48
+          "count": 47
         }
       ],
       "item_ids": [
-        "5a12ea18834496f2",
+        "23621af10de4c152",
+        "4aa73383954f9a0f",
+        "5b9228c7d6aaf9b9",
+        "3000290f63ae1320",
+        "1377e65242635a21",
+        "38a41045596e0db9",
         "dc0f149aa4e35ccc",
         "f0b91b38a170975a",
         "4aee541c981352bc",
         "792a298f9c028ff1",
-        "cefca897c11c5020",
+        "bb4a9b18b397f405",
+        "c1c7ec404fec3ba1",
         "f87f331018376680",
         "3c5e4f1979f73f78",
+        "f245082b46b78d67",
         "7d1da2ccba2cd6fa",
         "fd232c5e8d4efa92",
         "8cd7753cb918697a",
         "8b5ea2513ce6bb25",
-        "8374a48c0b2e2c8b",
+        "a3d9d3b42a1d976d",
         "56d8777e6d425d5b",
-        "c84b2ce583c640b1",
         "0ceb55888e8f7941",
         "db0307e043002aac",
         "ffab71a5127e6e61",
@@ -5935,13 +5906,6 @@
         "70b03bc506d7c233",
         "66888c679898eb6b",
         "9253a7f0b758b42e",
-        "2fc4c90408f413af",
-        "c345d7d593cba441",
-        "aec4bd5d2dc6c41d",
-        "bc8f03f7c96636a5",
-        "382d31fa7510411c",
-        "606d0801525c2935",
-        "a15c9e01ff336fa3",
         "bd36a74067330c71",
         "9d63bcf5808ead59",
         "0bf6a5586ce0738b",
@@ -5964,14 +5928,14 @@
     {
       "company_id": "aska",
       "company": "ASKA Pharmaceutical Holdings / あすか製薬HD",
-      "item_count": 24,
+      "item_count": 25,
       "selected_count": 10,
       "high_relevance_count": 0,
       "source_count": 1,
-      "latest_activity": "2026-12-03",
+      "latest_activity": "2026-12-07",
       "event_mix": {
+        "clinical_regulatory": 7,
         "product_platform": 2,
-        "clinical_regulatory": 6,
         "regional_expansion": 1,
         "partnership_deal": 5,
         "corporate_strategy": 9,
@@ -5986,10 +5950,11 @@
       "top_actions": [
         {
           "label": "客户需求跟进",
-          "count": 24
+          "count": 25
         }
       ],
       "item_ids": [
+        "408b7c24ea1db496",
         "6cd314d3d6c95522",
         "4a9789077cd6a521",
         "daeecd0ceb28f83d",
@@ -6019,13 +5984,13 @@
     {
       "company_id": "reprocell",
       "company": "REPROCELL / ReproCELL再生细胞",
-      "item_count": 37,
+      "item_count": 36,
       "selected_count": 15,
       "high_relevance_count": 9,
       "source_count": 2,
       "latest_activity": "2026-11-27",
       "event_mix": {
-        "corporate_strategy": 14,
+        "corporate_strategy": 13,
         "product_platform": 6,
         "partnership_deal": 8,
         "clinical_regulatory": 4,
@@ -6064,7 +6029,7 @@
       "top_actions": [
         {
           "label": "客户需求跟进",
-          "count": 37
+          "count": 36
         }
       ],
       "item_ids": [
@@ -6079,7 +6044,6 @@
         "65e1f4b5215ac9d1",
         "164619c559bf04db",
         "6f4a4cf215f19266",
-        "8813f8626d940064",
         "29e1d4f7a17f43df",
         "092cd09bb993ade6",
         "8db757da374ab2be",
@@ -6177,15 +6141,15 @@
     {
       "company_id": "rohto",
       "company": "Rohto Pharmaceutical / 乐敦制药",
-      "item_count": 25,
+      "item_count": 26,
       "selected_count": 6,
       "high_relevance_count": 1,
       "source_count": 3,
-      "latest_activity": "2026-12-01",
+      "latest_activity": "2026-12-08",
       "event_mix": {
+        "corporate_strategy": 18,
         "clinical_regulatory": 1,
         "product_platform": 5,
-        "corporate_strategy": 17,
         "regional_expansion": 1,
         "target_therapy": 1
       },
@@ -6198,10 +6162,11 @@
       "top_actions": [
         {
           "label": "客户需求跟进",
-          "count": 25
+          "count": 26
         }
       ],
       "item_ids": [
+        "3fa150cb0f405624",
         "5290e0925487cb34",
         "de309314866ac7e0",
         "d8c6e35530c562ab",
@@ -6299,7 +6264,8 @@
       "source_count": 2,
       "latest_activity": "2026-11-05",
       "event_mix": {
-        "corporate_strategy": 4
+        "corporate_strategy": 3,
+        "regional_expansion": 1
       },
       "top_topics": [],
       "top_actions": [
@@ -6310,8 +6276,8 @@
       ],
       "item_ids": [
         "7fe0c531de353ad5",
+        "7ae500f8ed3bc9ea",
         "6c9e3c3df6283359",
-        "0d437ee17ed0cb47",
         "dcbef71e403f860c"
       ]
     },
@@ -6579,8 +6545,8 @@
       "event_mix": {
         "partnership_deal": 1,
         "clinical_regulatory": 2,
-        "regional_expansion": 3,
-        "corporate_strategy": 24
+        "regional_expansion": 4,
+        "corporate_strategy": 23
       },
       "top_topics": [],
       "top_actions": [
@@ -6593,6 +6559,7 @@
         "f57f88f98078b35f",
         "710bb4cd7adb45f1",
         "22f29e2ced6ea714",
+        "bcaa2ba9eb83fe97",
         "7a4c10b8026e3fcc",
         "2af066236a5c7b93",
         "0e81dcedfc3c9158",
@@ -6618,8 +6585,7 @@
         "8923fe6cb7727e40",
         "dbfb2fe78e4c85d7",
         "977e993e3ae0e922",
-        "2bd904484961fcb6",
-        "308f463ea01e871d"
+        "2bd904484961fcb6"
       ]
     },
     {
@@ -6669,13 +6635,13 @@
     {
       "company_id": "molcure",
       "company": "MOLCURE / MOLCURE人工智能创药",
-      "item_count": 12,
+      "item_count": 14,
       "selected_count": 6,
       "high_relevance_count": 0,
       "source_count": 2,
-      "latest_activity": "2026-10-08",
+      "latest_activity": "2026-12-05",
       "event_mix": {
-        "partnership_deal": 4,
+        "partnership_deal": 6,
         "regional_expansion": 1,
         "market_activity": 5,
         "clinical_regulatory": 1,
@@ -6685,12 +6651,14 @@
       "top_actions": [
         {
           "label": "客户需求跟进",
-          "count": 12
+          "count": 14
         }
       ],
       "item_ids": [
+        "26eccc02d9c39324",
         "57d4cad22fecabb7",
         "efc816b0f3b44890",
+        "9ea2f9adb7fba448",
         "3e250fabd267162f",
         "6b31b6f5da0de7a0",
         "be85d08ec2041e44",
@@ -6887,13 +6855,13 @@
     {
       "company_id": "kringle",
       "company": "Kringle Pharma Inc / クリングルファーマ",
-      "item_count": 17,
+      "item_count": 18,
       "selected_count": 0,
       "high_relevance_count": 2,
       "source_count": 1,
-      "latest_activity": "2026-12-03",
+      "latest_activity": "2026-12-08",
       "event_mix": {
-        "regional_expansion": 6,
+        "regional_expansion": 7,
         "corporate_strategy": 8,
         "clinical_regulatory": 2,
         "partnership_deal": 1
@@ -6902,11 +6870,12 @@
       "top_actions": [
         {
           "label": "客户需求跟进",
-          "count": 17
+          "count": 18
         }
       ],
       "item_ids": [
-        "f1e9c02ffcec7391",
+        "ddc85a80a2e1fa86",
+        "6befb32d8a0427b8",
         "0297081f53489e05",
         "aa96d1b8d0501940",
         "8c7b5f1b05e1ae60",
@@ -6928,25 +6897,24 @@
     {
       "company_id": "cellusion",
       "company": "Cellusion Inc / セルージョン",
-      "item_count": 6,
+      "item_count": 5,
       "selected_count": 1,
       "high_relevance_count": 0,
-      "source_count": 2,
-      "latest_activity": "2026-06-10",
+      "source_count": 1,
+      "latest_activity": "",
       "event_mix": {
-        "corporate_strategy": 4,
         "market_activity": 1,
-        "clinical_regulatory": 1
+        "clinical_regulatory": 1,
+        "corporate_strategy": 3
       },
       "top_topics": [],
       "top_actions": [
         {
           "label": "客户需求跟进",
-          "count": 6
+          "count": 5
         }
       ],
       "item_ids": [
-        "ebacae3f5586374d",
         "73a85557c7a6be22",
         "17a6d45b58c3ac94",
         "6f4945fb8d4e05ec",
@@ -7101,14 +7069,14 @@
     {
       "company_id": "kubota_pharma",
       "company": "Kubota Pharmaceutical Holding / 窪田製薬",
-      "item_count": 39,
+      "item_count": 40,
       "selected_count": 2,
       "high_relevance_count": 0,
       "source_count": 3,
-      "latest_activity": "2026-12-04",
+      "latest_activity": "2026-11-30",
       "event_mix": {
-        "corporate_strategy": 17,
         "regional_expansion": 13,
+        "corporate_strategy": 18,
         "partnership_deal": 5,
         "product_platform": 1,
         "clinical_regulatory": 1,
@@ -7119,24 +7087,24 @@
       "top_actions": [
         {
           "label": "客户需求跟进",
-          "count": 39
+          "count": 40
         }
       ],
       "item_ids": [
-        "13bd1ac62a93d136",
         "759bbb3e3a7955bc",
         "c5eb6584dc835191",
         "e82b48b01b359635",
         "f159800076bb72e8",
         "81069ad780d7ef55",
         "7ce62b94d7bbd56b",
+        "9a9a601421ed3388",
         "86af4fee707442a3",
         "f0413ba22665dd0e",
         "0db92d3801c82350",
         "2049ea6456c1509e",
         "e51ce138a21dff67",
         "a878e9adb3515a0e",
-        "97904bbec2556c4f",
+        "206b3946d57734e2",
         "3ba65e4875ed7003",
         "66c724bffbbc8e68",
         "98f5ef2437b10822",
@@ -7151,6 +7119,7 @@
         "90f191617aa1b509",
         "84bb0354a74cb39a",
         "88ab9949844c1134",
+        "a07d862664626ce7",
         "dfa1dbf921d7c056",
         "b7b71ad90feb9c97",
         "928a090b10a65392",
