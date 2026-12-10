@@ -187094,5 +187094,1781 @@
     "tier": "archive",
     "score": 25,
     "signal_type": "news"
+  },
+  "99d5e70c738197bc": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Why AI Antibody Sequences Yield Different Affinity Results - ACROBiosystems",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTktrWVlBM0tWYmUzWWdZN0g4eWNzajdHSUM4bW5nbDUxQlBwOVJfcThWVnFneTFlSGtDbUJ6cXh4NGdSczVvRldUcW1GUlRlMEtiaGI4VWhUdm1pN3ZXNXBvZE1sN3RJdmVLTmNoWnd2Qmk0TW9ueWduNVp2ZHdxQ1p3?oc=5",
+    "company_id": "acro",
+    "matched_company_ids": [
+      "acro"
+    ],
+    "tier": "daily",
+    "score": 46,
+    "signal_type": "news"
+  },
+  "fccda52c9886331d": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "G4S linker - ACROBiosystems",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83QmxBZEpMR1pnZUNSa2xoWWx6V2FoejIyNS1ScHpYNlNSWnNoQlRxOWhoMlBja1JudDhNM3NKTndpV19wV01qZnpyMl95TldoY0NzckRKWk9BN3VKcExRSlZtTzhEaG9OYWZQcA?oc=5",
+    "company_id": "acro",
+    "matched_company_ids": [
+      "acro"
+    ],
+    "tier": "archive",
+    "score": 25,
+    "signal_type": "news"
+  },
+  "bf294ad12b92ce28": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort to Expand Access to Advanced Electron Microscopy - Business Wire",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNRnpYVHM5TWRlSzhKVjBWNUZacmhld2d6bHNQOUZjYWJ5ajdBZ3hQdmZEUF9BdktaQk52akpHSmpGYldTNVVzUmVieWlNUXJJb3ZHWmJuMUcyNzVIOG1LVmltT2NQRkcwQlBzeVVlQmJ0bVl2d0J4bTFjcWs0dW5vYl94MXl4QUgzTkRSUXRSbTVZN2pDaXJiS2RBZ2dYTlRSM2xnVjhQZ2EyTkFlNHFoTTFtbnJRb1ZPRnRXQTlOQzlEdUJZNEhyb0tfeTUwSHNHVVI0eXkwLU83NDhRX3FwUmNTdEVTNjJBd19mTVhlOGV3c0FGVTZsWElqT2dJS0ttY3NaM1Y0M0tRYXdqaGd3?oc=5",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 44,
+    "signal_type": "news"
+  },
+  "4724287df1738ff5": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "One patient, three diseases: Integrating kidney, heart and metabolic care",
+    "url": "https://www.biospace.com/drug-development/one-patient-three-diseases-integrating-kidney-heart-and-metabolic-care",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "528ad0c3d81c38bf": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Rare epilepsy space ramps up as Jazz, Xenon, more present data at AES",
+    "url": "https://www.biospace.com/drug-development/rare-epilepsy-space-ramps-up-as-jazz-xenon-more-present-data-at-aes",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 24,
+    "signal_type": "news"
+  },
+  "2e9a10361b670344": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Sanofi to examine global footprint in R&D revamp, building ‘home for drug hunters’",
+    "url": "https://www.biospace.com/business/sanofi-to-examine-global-footprint-in-r-d-revamp-building-home-for-drug-hunters",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 18,
+    "signal_type": "news"
+  },
+  "579d1545279c183b": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "The biggest job market stories of the year",
+    "url": "https://www.biospace.com/job-trends/the-biggest-job-market-stories-of-the-year",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "bedb2e60034e8403": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "6 biopharma job market predictions for 2027",
+    "url": "https://www.biospace.com/job-trends/6-biopharma-job-market-predictions-for-2027",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "78371892d3b66dc9": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Sanofi departs oncology, neurology as new CEO’s vision comes into focus",
+    "url": "https://www.biospace.com/business/sanofi-departs-from-oncology-neurology-as-new-ceos-vision-comes-into-focus",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 18,
+    "signal_type": "news"
+  },
+  "580d2d9fe4aaa7fa": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Lilly hits high note as psychedelic-based cheek film eases depression symptoms",
+    "url": "https://www.biospace.com/drug-development/lilly-hits-high-note-as-psychedelic-based-cheek-film-eases-depression-symptoms",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "6a47c543efcb1941": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Lost in the system: ATS software can overlook qualified candidates",
+    "url": "https://www.biospace.com/job-trends/lost-in-the-system-ats-software-can-overlook-qualified-candidates",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "b58b8da7c0f794a4": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "12 companies hiring in California",
+    "url": "https://www.biospace.com/job-trends/12-companies-hiring-in-california",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "52ab1622d4c6ab54": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "FDA warning letter threatens Hansa’s chances of approval, analysts say",
+    "url": "https://www.biospace.com/fda/fda-warning-letter-threatens-hansas-chances-of-approval-analysts-say",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 34,
+    "signal_type": "news"
+  },
+  "b70a59aaa55f79bd": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Lilly’s just getting started in weight loss and beyond, Capricor calls out FDA error, more",
+    "url": "https://www.biospace.com/business/lillys-just-getting-started-in-weight-loss-and-beyond-capricor-calls-out-fda-error-more",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "0517df0329fe4b44": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Roche adds early-stage option to MS franchise with up to $1.45B Progentos buy",
+    "url": "https://www.biospace.com/business/roche-adds-early-stage-option-to-ms-franchise-with-up-to-1-45b-progentos-buy",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 18,
+    "signal_type": "news"
+  },
+  "bec105c78798e2dc": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Big Pharma-backed Enara raises $117M to search for T cell engager targets in the dark",
+    "url": "https://www.biospace.com/business/big-pharma-backed-enara-raises-117m-to-search-for-t-cell-engager-targets-in-the-dark",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "090b98399149223f": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Ion Cloud Nanostructures Give Neurons a Boost, Support Functional Recovery in Mice with Spinal Cord Injury",
+    "url": "https://www.genengnews.com/topics/translational-medicine/ion-cloud-nanostructures-give-neurons-a-boost-support-functional-recovery-in-mice-with-spinal-cord-injury",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "9b6ab48de73ae946": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Mosaic Nanoparticle Vaccine Shows Broad Protection Against SARS-CoV-2 and Related Viruses",
+    "url": "https://www.genengnews.com/topics/infectious-diseases/mosaic-nanoparticle-vaccine-shows-broad-protection-against-sars-cov-2-and-related-viruses",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 22,
+    "signal_type": "news"
+  },
+  "7cfeb1c99553b3cd": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Anti-HIV Antibody Delivered by AAV Prevents Rebound of Simian HIV in Newborn Macaques",
+    "url": "https://www.genengnews.com/topics/drug-discovery/anti-hiv-antibody-delivered-by-aav-prevents-rebound-of-simian-hiv-in-newborn-macaques",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "3a30bc7e447b33d1": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Measuring What Matters in Viral Vector Production",
+    "url": "https://www.genengnews.com/resources/ebooks/measuring-what-matters-in-viral-vector-production",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 36,
+    "signal_type": "news"
+  },
+  "c0988b5c13d88710": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "U.K. Launches Regulatory Support Service for Biomanufacturing Tech Developers",
+    "url": "https://www.genengnews.com/topics/bioprocessing/growing-apart-culture-based-sterility-test-alternatives-2",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 48,
+    "signal_type": "news"
+  },
+  "a600680d3611b5c9": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Exosome-Based Therapy Pioneer Quests for High Quality",
+    "url": "https://www.genengnews.com/topics/bioprocessing/exosome-based-therapy-pioneer-quests-for-high-quality",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 16,
+    "signal_type": "news"
+  },
+  "c7efa9b2dc20f13f": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Function-First Cytotoxicity Screening Cuts Antibody ID Time",
+    "url": "https://www.genengnews.com/topics/bioprocessing/function-first-cytotoxicity-screening-cuts-antibody-id-time",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 32,
+    "signal_type": "news"
+  },
+  "acb91405cd6f11c2": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "What Happens When Manufacturing Meets the Clinic",
+    "url": "https://www.genengnews.com/topics/bioprocessing/what-happens-when-manufacturing-meets-the-clinic",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "57848821271e327c": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Epana Launches with $118M and a Cell-Targeting Approach to Treating Autoimmune, Chronic Inflammatory Diseases",
+    "url": "https://www.genengnews.com/topics/drug-discovery/epana-launches-with-118m-and-a-cell-targeting-approach-to-treating-autoimmune-chronic-inflammatory-diseases",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 28,
+    "signal_type": "news"
+  },
+  "e6c77222617614b2": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Higher Upstream Antibody Titer Through Process Intensification - Technology Networks",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMXpYSFV3RHh6ZFQyQ1pSbk5ZWDdlWk5DXzVjVEw4ODk5YV9ZbmdrWEpGZ0VFdzVZVUZORks4WFhQN2s4NldvV1AxYkw4bW9lN0RlSVpYYnc0N0pkemd3V0RQRlhvR2FidUJOTF9lOUlQOEVHZ1ZtSDFGaTlpUl9FQS1HbDNMd0NiNmM3X1JqNkdacUpyckp0Tzd3T0Fta2pCZVU5dk1MNnlpcHVMaS13TjdyNFgwcE5Ec0dwbEVFMllxQlZGT3c?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "494b59e48b3b458d": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Huntington’s disease research: moving past setbacks",
+    "url": "https://www.labiotech.eu/in-depth/huntingtons-disease-treatments",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 18,
+    "signal_type": "news"
+  },
+  "792ceaa9fc9ea66a": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Preclinical Pulse: The research catching our eye in December 2026",
+    "url": "https://www.labiotech.eu/best-biotech/preclinical-pulse-december-2026",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "4579415d077e2d90": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Eight impactful biotech companies to know in New York",
+    "url": "https://www.labiotech.eu/best-biotech/biotech-companies-new-york",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "fef309b008d636cf": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Sanofi cuts 16 pipeline assets as it narrows therapeutic foci - Pharmaceutical Technology",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZmxrcWJPekRhUEprSWlIbTdDVllPOWR1XzdDVm9ibWk3WmhaTFpERW1pN2FhSWxZX3ZJWjhOT3E5cWNMLWhaYWZLNGtSOVRKa1NFMmU1Tm9JcmxEN3ZwVEE5R21yb1JFN1cxRW1Jdnd6d2xBbGlDQTdtUEJNQ3hIZ0dBTERIeWIwLXktN29qNFZXeHNiVGZfZE9tWnd4SVRSMzdWYWdUYnZvRmdqUWc?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 20,
+    "signal_type": "news"
+  },
+  "2f8106a802a1bbf8": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Navigating EU GMP Annex 1 The Latest Updates For Final Sterile Filtration And Single-Use Assemblies - Bioprocess Online",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORUd3eUFlVDc1d3JqWlRhcTlwcGFkN2lLcFlFaEV3Z3lfcEFGckdPalhxUjhIeWZuV2prcUpPRkpNaVFIV3ZoNXpCSk1CbnQydzZuUm84Z2x5a2RHM0s0RVY4NktzX2xWdFVWLTZJN0ZFcVg4X0RsV09CS0Q1X3BXdGp2WEIwRUNvQnJTY2JVQ09QYklxMkx5TnVyNlZKVnZTcUNMNl9mQTJ4TUthWlAwcGVBckpqaWk3NjZXNG1QaEw5UnRuTXljbE5kbDFJVlQ4V1oyZm9B?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 16,
+    "signal_type": "news"
+  },
+  "a045c0836e22399e": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Building a Resilient Biopharma Ecosystem Securing India's Path to Global Leadership - BioSpectrum Asia",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUFFKa001N0ZJaHlXZlFCOEF0SW1janJyaWdQcGhQbWJHSHBpWExwUzI5SEM1cGJhMGdVeGZxZFNxOUxFUjhjdmhQUkV2aUNsZDRsWjl2czNsQzFVV29lT21iWDN6T0FMa0s1QUVTeTBmempfNERsdnFPN21yV21VVFl0YWloQ2FpT0JpMnU5RVBZQ1NNYWU3bjlWXzNVWUNzREFVOTRwYWVhQi1qMDFLVlRPNF80bEFVS1FmV0xxcTVmblpsMnE0VHRUcHIyU2pZY1E?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 18,
+    "signal_type": "news"
+  },
+  "e726dd613ee6fbf1": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "21 Women Named to Life Sciences C-Suites in 2026: The Sourced Record - BioSpectrum Asia",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaW1yOVlwV1RyUTI1bm5nQmpRVmZSRDlDempvelFnM2RJMGNkSEhaQTRSTVg3SXFuT1FGV1RYUGoyYUhHTm96T1AxT1lnRHltRW0xM3EzYTJ4ZjktU2FsblBWOU5wNGV0SjNhSGNoX1dUSm1OSUt6RUcweUE5QmMtVVRUcUhuVHJULUpxazh5RXFQT1MyT0ZHamtYMU02OF9hRUxRMnBvN21YbEIxdkp3OG56LTVrckl6dy12NEt6VQ?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "c6db56e7c624adf8": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "SABCS 2026: LigaChem’s ADC posts 47% response rate in breast cancer after Enhertu - Korea Biomedical Review",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pdldPMkJjaVBaeGx4dFNtbHYzLVctTTBPeDBTeFFFTlJNZFhRT05KQWFDRm1IbHQ4MjJZNzVSaWwtcnV2ekJoSUJ5VkNMaVNCUkltbkpaaFRYMjJCdFMzQnMxZ2x3THQ4S09ZdWZ30gFyQVVfeXFMTy1vOWFLTTFtcDBZTGxxX2NUSVF1RHJQaVQ3cEJpeGN2R01vZFdjZ3ludU9GMTlVdXQ5ckd1S1RpM0RXMkJtTHN2cmVUdWJIR3dPOTBUT3lNZFFxUnNrMXNOUFN0SmRkdVFiMlZETjlodDNn?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 16,
+    "signal_type": "news"
+  },
+  "26899e9dbc7b546b": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Daewoong secures licensing option for US biotech Qymune’s bispecific cancer drug - Korea Biomedical Review",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UdjFrd3dROXRXZ0Z4YzU2MGI1ZTFSNm13VHZncXFuR0dkMG5HSFZfM1R3OGZYbDVrQXM1SEZXLWMxeTA4UHEybUE0dS1HTUNTa21pMWw2SmdhMmFYV3JnczVUZ0o5T1JHMWlTczZR0gFyQVVfeXFMTXZSX0t0RlV4ZDF0V1JQUVhDUTlrRUxiQnJUS0tjenlQU1pyaDk3VVRXZEtucnA2NWpzT0NZdnFlR0FhUHpOVG05RWtGeHZFLTZZeFZTZ2pTek5tOTlmakhSdEt6MnVPVWhPTmNhYnVDeEhn?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 16,
+    "signal_type": "news"
+  },
+  "c6577dcc6234527f": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "AbTis defeats Ajinomoto’s ADC patent challenge in Korea after US victory - Korea Biomedical Review",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KYXhyNzYyX3JvbUh4WkpjUEJNbGhQSVBTWHc5VVYxY1RZQzBfbGtjekZ3ZVpkTGdua3NBWWRRUnJvYlJyRVRKRDVBY1EtVHN0ZEZQSDNEVFJXVmJubFE1bW9MX3l3OFNBQXkwWDF30gFyQVVfeXFMTWVKbkYtTEpYV3dnMGE2ckJUWEVlVmNaTWlvZ3ZaNjR5OHFUVUZBNW9FSnNjVExhZzBrZXdWc25rQVNLd2Y5eVkwRGF1ZHcwVmY0bXgzWEpfY3JtaEJ5LXVVOXBid25sLWtWWnhiQWg5ZnZB?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 16,
+    "signal_type": "news"
+  },
+  "4ef75ac9a1f65fe0": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "SK Plasma, AimedBio plan first human trial of ROR1-targeting ADC - Korea Biomedical Review",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WWDVRTi0tdkI5eUdnWUM1QmVrMkJxZThlMzlFZjkxWVI3ZTBUZnBtTmwwVUJJOThsUUF2SXVkbnJ6eHBfYzNGUENtRDd4Y2dZcXJUZHR6NEdzM1hwc291M3NaQl9hbmp2T25SSWNB0gFyQVVfeXFMTXdDQTJiUC1LYVdlSGdWcjlwOTFpci1PNGxsMk9wNGQ3Qmh2NEM3V1l4MTNkbktVS1d1WWZ4Njd2Mm5xQU5uU2QyZ3h5dE02ZTUyMldVYnJfaGRUbnpqMUttYXB6cmJQbExjbmhMTTNpV3VB?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 16,
+    "signal_type": "news"
+  },
+  "2e1844e3cfc58830": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "\"India can create globally relevant biotechnology companies by solving its own healthcare challenges\" - BioSpectrum India",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbERYbmZucTY0YzdEcnhGdmV1THI4MG5yWWtLbHpvM01vRmRLVk4wOGZNTTdtaHM1dG9OSi02bVVINTRuRllSeDR0OHA1TWZPSGxSbEttUk9ielZZZm9HaWlQd0loMEVlWGJtLVFpbDFsMDY2VnVpaW5XOFMzd2EtVzFXd2ZfeUp6ekt6QWpTMGNuQmRRTHM4R2g1U00wRjJKeHNnOUlBLXlTLWRmUmw3N25ZTE9MRnVXS2FTaTBsRzJJSmVxZ1lrUU9nZnotc0xLZ0FPVDBFbm5OcGJaR3RUWTJsSGI5eWtp?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 20,
+    "signal_type": "news"
+  },
+  "2aeccc82d31cb141": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "渡辺会長、指名委員から外れる メディパルHD、臨時株主総会との関連は否定 | 日刊薬業 - 医薬品産業の総合情報サイト - 日刊薬業",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Jb0l5Zjg2eDM2dGJSVWRhTW05enFCeGpSeWIwVThzc25VSWNtYkw1QW5BZE1ocFg5UTRyaHR5UFVTOURoT2RCMg?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 16,
+    "signal_type": "news"
+  },
+  "d05ab0aa83236292": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "三師会が上野厚労相に要望「物価・賃金上昇へ更なる対応を」26年度第2次補正予算、27年度改定の加算で",
+    "url": "https://www.mixonline.jp/tabid55.html?artid=81372",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "5a00d942ab6f1c7b": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "GE薬協 不採算品再算定の適用要件の抜本的な見直し要望 平均乖離率要件満たせない現状を各側が指摘",
+    "url": "https://www.mixonline.jp/tabid55.html?artid=81373",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 16,
+    "signal_type": "news"
+  },
+  "ec3cbbf35316ae10": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "中医協 27年度診療報酬の加減算 診療側「大臣折衝超える引上げを」 支払側「追加的措置講じるべきでな...",
+    "url": "https://www.mixonline.jp/tabid55.html?artid=81371",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "7b5b3a4220db200a": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "【中医協薬価専門部会 12月９日 議事要旨 日薬連、日米欧製薬団体、JGA、卸連からの意見陳述と質疑...",
+    "url": "https://www.mixonline.jp/tabid55.html?artid=81370",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 16,
+    "signal_type": "news"
+  },
+  "bd56bc24de29e343": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "リジェネロン ヘマトロジー領域の選任営業部隊 27年Ｑ１新設 所長と数十人規模のＭＲ採用で上市準備",
+    "url": "https://www.mixonline.jp/tabid55.html?artid=81368",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "46092fb2c8dedd3d": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "中医協・高町委員 経口GLP-1念頭にクギ「実効性ある適正使用や流通管理を」 マンジャロ「遅きに失し...",
+    "url": "https://www.mixonline.jp/tabid55.html?artid=81369",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "70733fb629d8b64d": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "中医協 半月板切除術適応の半月板損傷の治療用製品・セイビスカス注 保険適用了承",
+    "url": "https://www.mixonline.jp/tabid55.html?artid=81367",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "eb30f487a025f702": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "自民党・医療委員会が決議 27年度薬価改定「市場実勢価改定を実施しつつ財源の構造転換を」",
+    "url": "https://www.mixonline.jp/tabid55.html?artid=81366",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "454a695034f99711": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "HIV-1感染症薬・ビクレンボと全身性ALアミロイドーシス薬・アミロペイブ 12月15日収載へ",
+    "url": "https://www.mixonline.jp/tabid55.html?artid=81365",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "7f0b7cdf6b9ee9c5": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "全球同步再下一城！匹米替尼 FDA 获批用于 TGCT 系统性治疗 - ByDrug",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00WVlNOHUtNUlIb1dEdGhTUkpxZ1VrVDlaT2VYT3RqbXp6ZkNlN3VDZjdDNk9BQlZTSjlWWExnREEzeHBSTGhpY3hCMUdyZUxfNGk5a3lHd1RrTGJuRFRsa0lQeGVxTUVWWEY3amE0aF9ETzd2Q213bXQ3M0laZw?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "1a5fcdf8e2855ae2": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "加科思重磅抗癌新药，美国临床再进一步！ - ByDrug",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZWjM0dm5tN0JEdVNVUV9iOHVQN01sdFdSOUJmLXJFTHMtNEU3dWg4VDNjZUwweWRTY1VBWlRBYXpfS2VlV2RWdWhITVV6TVFBUG1laFV1azRNRjBVZm1WeGhlTVZsbFF5Uko5S3lnQXNCc2dySm9IWWtDRUd4Zw?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 20,
+    "signal_type": "news"
+  },
+  "eaac21eca47cb60d": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Merck KGaA & Bio-Techne: Inside the US$11.3bn Acquisition - Healthcare Digital",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMHFZMldZQ0h6V1FTWHY5aTZ4c3N0NXRGU2t2WHBaTm5oZWhZclRrN2RlWUJwODJBM2xuNnNwNVY4dWJZOUx4YWI5YlE0V0VJVVIyTkNnQWlSY3ZLeU1tSlhsdE95S1FTY05BTjZRZFloeTdDaE52a2xnYmM4WERDWF84NjBZWWphOHdYTzBVQUZSZw?oc=5",
+    "company_id": "merck_life_science",
+    "matched_company_ids": [
+      "merck_life_science",
+      "biotechne"
+    ],
+    "tier": "archive",
+    "score": 38,
+    "signal_type": "news"
+  },
+  "b7a6331774c0f7a6": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Sustainability Built In: How Merck KGaA Darmstadt, Germany's Daejeon Center Advances More Efficient Bioprocessing Production - Morningstar",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxORE1fbHY5cWZjWk1PTFBmejJXNXY4VWJicUNCZjJ5Unc2ZHp0dU90QzR2QjlaRUVLVmM3UWtJWGlWVG12cmRjWGdJZTQ5bjBObS1jZnRCZE9ob296MTNYQk5PV3dlV05fT2VVZERoVWx4RE5zX2kzU1V0NUR6RXR0QXpBamNUdnVZU3M0VG12X3BWSmFDWGJ1T0VQdDFuZVBWNm83QWowcTF4R0dLTXpHdTVRVUVYYnBwMHpKQVNHWWZkSVpMY2RBZHR5eWVrcnRjcll0Q0FEaFFsZXZTTVp5aDRza3N1WE90c3lITUhxc2wyN25CNUwzQ1c1dUJmLVZNakdBdncxMA?oc=5",
+    "company_id": "merck_life_science",
+    "matched_company_ids": [
+      "merck_life_science"
+    ],
+    "tier": "archive",
+    "score": 36,
+    "signal_type": "news"
+  },
+  "7a8c0338623d88e4": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Missed Sartorius's Rally? What Holders Had To Believe - Webull",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XRVdFMGpLd2VtMFhjRFVPV3pmaE5XMnVRUjRyRXdPaHZZV0xCNW1RTjZGLXl3cFhDRm93dTdrN1V0cXJrenpTbU1rMVI2a2pyRDBXNG9ldjY?oc=5",
+    "company_id": "sartorius",
+    "matched_company_ids": [
+      "sartorius"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "54a93e9c2063aafc": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Thermo Fisher Scientific more than doubles footprint of Hillsboro NanoPort - Forest Grove News-Times",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVnRvMDU2VUlzbm4yY3RYNnpINUZFX2NSV2wwakVEdVA5R3haNXNWQVJ5T0tCb084OV9lMjU3b0pDYWRkUXFtZkJCdjVWQXpvVkh2NVFaWTkzdDV4Nkh4Nm84N0hhN2h2a2VIa1ItQVNXTFdWdjJjM0dtcUFCb29Yc3RWZG9tMVJDNFc5MlNadG9melc5bDFNRGNLLUJGX0g1TXRBYWlzcjM4dVNSTF9nQ2JmRjhyUWVDdzA0?oc=5",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "e472d31b075529e7": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Thermo Fisher Doubles Size of Hillsboro NanoPort Facility - The Hillsboro Herald",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMFA1OWtuaGhMVnZjcUJmanZOV1RRNTRaQ2FMNmlnOFFzSnpsNzJUa2VvUzJBNnkzSXBPVWZSZE1URWl5LWZ6dDZYQ091RXlqZTl5eDg2TUJhb3hobzBDZFM3NWhoQUR0TGJhclZIWUg3TEM1encxVWpBTXgyOWg4b1IyZ2F4VjNqWV9tWUFRWQ?oc=5",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "a8a4284081be6d02": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Thermo Fisher Scientific Opens Expanded Americas NanoPort - Wiley Analytical Science",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2g3cDdyWkktTXllZmZhWm9oejVVbHFJSVlEQ1BIOFMtRExhVWxwbFJtVG5FX0RVTGoxdW1ZWU9BMWpXcG95MGNrQ3ZYbXJhVXFhZEFUWXQ0UGg0YXMwLUx2dVRlRllvMFhSMERrMExCTElnYmNvNjlkc0dRSVMzNWo1ajc0N3lmU1FLNXZhY0Q2SWh0QUtmQkZxZnEyVklnMlh0RmVFYnFabnNYZmc?oc=5",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "e7aaf6b203fbc328": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Thermo Fisher doubles size of Americas NanoPort to expand access to advanced Electron Microscopy - BioSpectrum Asia",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVl81TkJ0MnU5YktqZ1AwT01rSXZFY3NNS082RzVsQ25XT3JxMkV2SE03d3B6bjhPcXNHTjQzejlBWE9EX0s1R2V1TzhVY3k1cjFsM21ldE5lTjhwWFVJUG9BbU55Y3M2Skd5SGZnekZDMlR6azZXNVFUSFpyaDBfZHZqeFVXdVJSUmhTVmNLaFlXWE9QOWs2Q3BueGxwOG9RMFBBMTZHOFRtaUJwcUlVWGhOcjFRSWRZazZuZUpobFVLcGc4Rm1rU3N0RU5zekxUeFQ5d2ZkdndheGtGNlVzVA?oc=5",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "35aa4c9c999243c1": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Thermo Fisher Stocks Move Lower 1.33% Even as Wells Fargo Starts at Overweight With $850 Target - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNN19XVWZzOVE4aXRGcG13SkNwNTZYM0FULWhrbXBKc293aU1iTXZxeGx3dS00MUtIOEw2bEhld3dSSmo0YTRjU1hqaXdUcGhpYl9xMllrZC1YWXFIYmdudWFIenVWTlNhZGdYc3VqRlhZZDk0NXhUbE1qWlRiMXRmbWd0MTVOTXBQWExaNWNPT1NIenV6aEJnRzRzUHBCdkFXWF9pQkJhZHhxTGdnMi1VNWpyOXdOSmJQcEhiT0NvZnRXRFQ5NFRyMUd2eXExT3FzNG5HS2laM0JQOS1vbktSZDJUSTF0NjIw?oc=5",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 0,
+    "signal_type": "news"
+  },
+  "d31d471972744d34": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Thermo Fisher CEO Marc Casper sells $6.88 million in company stock - Investing.com Nigeria",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMHNhYVphdDJDRVppeDVJU2t0RU5pX2dYNGJDZTV4a2l6RExTMElXUUJPMVpjY29SdmFCQjNQWEdZYUo3R1BRcmxqeW9FVjlVOXNHQktTSnQ1TFdQNlRGYVhNeVk1bW5pVTJwVHpuQnZ3ZXpKcEtUNUNpRlZnTHNfWnRPWEJzcTNWZFFxRVluRFluRjZJZWZNdzdwZTVHeUQzUEQ1RTVBNGJxeS1VMmNONXJubEF2NzJ4dUhfcU5FbllDa0k?oc=5",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 0,
+    "signal_type": "news"
+  },
+  "d72181fe28d61d7b": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Wells Fargo initiates coverage of Thermo Fisher Scientific at Overweight, sets price target at $850 - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSTFXY2VIUHkwNTNLSWJtOC15MnVGZjAzRXhzU1BaR05CcmtYVUhDR0x0ak1Ka2t4QVFzMHJfNEo4UXlTVkQyOW9ZYV9KeW1hR0p6eGtBY1JGUTNadWp2dXM1eV9JR004T2hJUU9FN0ctdnNjMEdINFRrWkVXSXJUemVqN2ZrQkZWcE5lQU42OUNNb3l5ZmdwUTdKY19Bb2ZDajVzRUxXbzdheU5rMVBKVExQU0w4M0JVUmJfSkVFQ0xjQm81Ym5ucGZhcmtadXdBQVFEQzZyS1NFdUhsR2pOdGpSUHY1ZThMMFlUTUlEWWs?oc=5",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 0,
+    "signal_type": "news"
+  },
+  "acf11f3ef9d7ef68": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Thermo Fisher stock gets Overweight rating, $850 target from Wells Fargo - Investing.com",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeWk4R2lTYXZ2cHpBZ0xDeExvTzFNM0JhbXVyR3dsWnQ0c1NfRUhOaEd0c1NhMzM3VExDTXJiSFM5TmhjRVhSbG9aWHdLQXlLSnBBencweE11Y2tPbDVMbno5U1FnbTRaaEpESnhnc1dxOUJvalBWUnpHdXl6cDVCVlp0REhseGNDYy05N2ZvcFVMMVJVTlREcWhSMU5UeXdnVlVyZDVZYkhrajRKTG11ZEM0MEJneE1icTJ0STB5b1dKNkJhcVZZTURB?oc=5",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 0,
+    "signal_type": "news"
+  },
+  "3f64f31871ca223c": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Form 4 Thermo Fisher Scientific : Marc N. Casper (Director, Chairman & CEO) For: 7 December - Investing.com UK",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMHRUVWJMMV9zVXhPeVhZaGVhTDA1NFRWd0pwRDU1SERzX1o5WUU1QzVYa0xOR1BiUldOWEd5X2hQclJRNGY2d2lUVFVac0I1S1Y5Mk1TY2U5X1lMeVEtZlpVbU5DU25VRXE5RmNnZ2ZCYjFMTl9zdEVtVUpCcDZnTXNkb1lmVEpkTDcyOTFyeDRjNEJRXzZ4N0R4Q2JQMHU1M01VcHJyN3JCU3BLS2p6YTNpenpyN2paWVJzNDFicVBkZUg4UXZNRjVHZi14NFhGUGxLc1hBZzdHS2NZS1E?oc=5",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "392de4e90accd846": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Thermo Fisher CEO sells $14M in company stock - Investing.com",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWFwbEY0OEYyZ1FkZjBEUnBYZkZ1TEEwZFBHWjhRREtzVE1JTmZ6Uzl1TUcxaEdSeG1kakRCWUlkaFJ6LWh1X2ZLdE9tcGNuQ3YzcXQwa0h6eUR3bGVTN2RfWUVHcTZFY3h1clNDRjE4ZEM4REREeVpGSXM2UjlPWW9wbXNYUGRqOTVpQll4UDl6QVBxT0k0ZXZoMVB3dDFzMHdCUUhlZ1BjMGhKTmc?oc=5",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 0,
+    "signal_type": "news"
+  },
+  "a9dd5965d4502b73": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Thermo Fisher (TMO) CEO Casper sells 9,720 shares at reported prices of $697.55 to $711.01. - StockTitan",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORjhUWFNmWVROczBHT3ZvMnI1S3N4NVhINWh2clZ4anJrWDg4eHpST1hTNFNiZEU0UWxaUndfbGZWWnBVRXY5di1KaE1pZlpESExJYWVWVHF2cTQ2ZmxnSU9oTmV1ek5XanhOMXYxckRpQXZZNWQtT3pLUV9SZVhwWTBySDNWWC1fUWZDYjFoZTJEam9XRWEyMm9EQXBOZ1E3WWgxTGhpRDZ4LTlUVUJYOHhaMzFxZDFWaEk5ZW1n?oc=5",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 0,
+    "signal_type": "news"
+  },
+  "8ebf61e5de53ad07": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Thermo Fisher Scientific Inc Stock (TMO) Moved Down by 3.17% on Dec 9: A Full Analysis - TradingKey",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYkNHSUpJZThwR3kyZ1lwTGpqRVVuNUlWemRHbjFVcUw0ZXdSd1hJc1RSZUZVUFJLZHFYNkd1WTFhNW11SzFzYnhmSDM3cy1YdzdwM1o2WGttcDJjU3ZIRUdtUWV5cXlGWmNwY1p1cEJpMVhVZ2pjYkhvdWZvZDN4djJNX3A5VFJxUnc?oc=5",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 0,
+    "signal_type": "news"
+  },
+  "1406d73c68cc75ca": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Wells Fargo initiated coverage on Thermo Fisher with a new price target - Quantisnow",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZGkzZEg2bGxPa3ZjdmtIQVVmUENEQmJSdjUyU2t3WDN2RURLckktNHhEbjVtSDRybkZBel9xQ2I2UGZHR2ExbWY1a1AzZS1yUlpUQ0VZM1FLM01aYTZJVmRsQTh6dlVUYXg4cmxZYnlNQzVhekpXLVpUTUpocWotUjdSYW41V0dlOXo3dXNOSTI5bFRnalhUQ2V5UGthWHFlZWpZ?oc=5",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 0,
+    "signal_type": "news"
+  },
+  "ce42cd944737a7a1": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Thermo Fisher Scientific stock weakens as support pressure builds amid continued seller control - Traders Union",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaDdDM25KOTNuVXhsZ3ZmT3JmWUhzQjFkNEp1cl9qOHIxLXAwOXEzVldfcWtYWkFZUTFReG9rU015eFBtcFVDV0l2Nmx1S0t6UVFOTkJGSW1GclFHUFlqVVNmdnJjYVZmS1JENWRfVE9vMUdiVXFCQWE1ZzRrTHBxUVYzS1A2b2UwR0R6RQ?oc=5",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 0,
+    "signal_type": "news"
+  },
+  "9b493c71159fe791": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "12月9日のThermo Fisher Scientific Inc (TMO) 値動きは3.17%下落：主な推進要因が明らかにされました - TradingKey",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNGhER2ZkNHlsQVVpbDJ6VENYdjlhNFhXa08xTkxQT2NUTTJmaEJQUFdlQ0huNzBWcll5RDdBTFRlS2ZMYUdGejJfVjdSNEJUYzBGc1pUdzkxdFpXbFV1Wmh1QjQxTkRvcEQzUDR5enBTRzhaWUdjV0drX3FqQ29pR0s3VXE4cmFWdWRneGF3?oc=5",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "48d0f374730ba16e": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Thermo Fisher Scientific (TMO) Rebounds as Organic Revenue Growth Improves",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a99dcf434482a88db5c2cae1023db&url=https%3A%2F%2Ffinance.yahoo.com%2Fhealthcare%2Farticles%2Fthermo-fisher-scientific-tmo-rebounds-161237647.html&c=10758154783667076254&mkt=en-us",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 38,
+    "signal_type": "news"
+  },
+  "813e4acd3e45daee": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Thermo Fisher Is Up More Than 15% This Year, but $1,000 From Five Years Ago Is Worth Less Than $1,100",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a99dcf434482a88db5c2cae1023db&url=https%3A%2F%2F247wallst.com%2Finvesting%2F2026%2F11%2F29%2Fthermo-fisher-is-up-more-than-15-this-year-but-1000-from-five-years-ago-is-worth-less-than-1100%2F&c=2590676117040813056&mkt=en-us",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "152d119394eaa72e": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Thermo Fisher Scientific Expands Americas Nanoport Facility in Hillsboro, Oregon",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a99dcf434482a88db5c2cae1023db&url=https%3A%2F%2Fwww.marketscreener.com%2Fnews%2Fthermo-fisher-scientific-expands-americas-nanoport-facility-in-hillsboro-oregon-ce7850dbda88f321&c=6776063685538188247&mkt=en-us",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "4ee869afc76a9c3b": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Thermo Fisher Scientific: Growth Is Picking Up And There's More Upside Ahead",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a99dcf434482a88db5c2cae1023db&url=https%3A%2F%2Fseekingalpha.com%2Farticle%2F4974741-thermo-fisher-scientific-growth-is-picking-up-and-theres-more-upside-ahead&c=6401394571608852463&mkt=en-us",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 0,
+    "signal_type": "news"
+  },
+  "e09178ccd39c56fd": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Celestica, Eli Lilly, Thermo Fisher and a financial stock: CNBC's final trades",
+    "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a99dcf434482a88db5c2cae1023db&url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fother%2Fcelestica-eli-lilly-thermo-fisher-and-a-financial-stock-cnbc-s-final-trades%2Far-AA2iMSlp&c=16116809642449599963&mkt=en-us",
+    "company_id": "thermo_fisher",
+    "matched_company_ids": [
+      "thermo_fisher"
+    ],
+    "tier": "archive",
+    "score": 0,
+    "signal_type": "news"
+  },
+  "9703f2824ea9a158": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "第3回 医療機器開発シンポジウム アカデミア連携の可能性と挑戦 ～オープンイノベーションの最前線～ ≪がん研究会：現地開催≫",
+    "url": "https://www.link-j.org/member_event/article-55359.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 44,
+    "signal_type": "event"
+  },
+  "9a1ee0ca35d9cff7": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "『疲労感の軽減』に効く、次世代の研究をAIで考える。～疲労に新発見という活力を与える、次の素材・ヘルスクレーム・作用機序～",
+    "url": "https://www.link-j.org/member_event/article-55150.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 22,
+    "signal_type": "event"
+  },
+  "dfb961dfc124a9c7": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "【12/16（水）15:00開催】シンポジウム「進化するAI、医療はどう変わる？ ― SaMDとフィジカルAIが拓く、医療機器開発の近未来 ―」《〆切12月15日（火）17:00》",
+    "url": "https://www.link-j.org/member_event/article-55069.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 36,
+    "signal_type": "event"
+  },
+  "acc436f743ab9b11": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "医工連携セミナー｜医工連携活動における生成 AI 導入ガイド -効率的 な新規事業創出のヒント-",
+    "url": "https://www.link-j.org/member_event/article-54764.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 36,
+    "signal_type": "event"
+  },
+  "dcfbec9621b01def": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "東北大学MICHINOOK シンポジウム「科学とビジネスの近接化時代の“新”産学連携～半導体・機能性材料分野における技術・人材・拠点戦略～」",
+    "url": "https://www.link-j.org/event/article-54643.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "event"
+  },
+  "84099ab55a5fd6de": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "第17回 富士経済・動物薬セミナー2026",
+    "url": "https://www.link-j.org/member_event/article-54517.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 28,
+    "signal_type": "event"
+  },
+  "4f75654f7c1b997a": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Lhasa社毒性・安全性評価ツール 「N-ニトロソアミンのリスク評価と変異原性予測の実践」",
+    "url": "https://www.link-j.org/member_event/article-55462.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 22,
+    "signal_type": "event"
+  },
+  "b8f18c307fb11ceb": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "FRONTEO、医学論文探索AI「KIBIT Amanogawa」を活用したアカデミア研究支援プログラムの採択プロジェクト10件を決定 - PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ERFluODJ5RlBQTU5rNGNMZWhJTmFMYVpxNlE1WWpIRmhIV1JwY0Fyc3BZcFJJbEk4T2FrajFVUlAzUzJ5VHJzcW1CZWNsLVNIWFZFeHM4VVBaUEt6VmI2M1F5dFBocjBaZmc?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 8,
+    "signal_type": "news"
+  },
+  "4669e45c5d4e1402": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "筋萎縮性側索硬化症（ALS）治療薬候補 ロピニロール塩酸塩「KA-2301」の国内第Ⅲ相臨床試験に係る治験計画届の提出に関するお知らせ - PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zM2syWEVZTEk0WUlzWEo0MXBIdEtWRk5ta0trWEdXQmc4VG1xM2ZsMHBoUEpoTUhtbjFwbGlJbXh6VE14eUgzZm1JN0RRZnhiaEJ6ekR3ZFhfN1lHWGxvZmhfQTR5dEhMcnc?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "b431019985134e26": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "【エテルナムDR】歯の美しさとともに、唇まで美しく。エテルナム、歯科医師向けイベント「WHITE CROSS」に出展 - PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tVktjUU5xU2lYaExRREs1T1pjalprNG5zOVA0T3FsLWQyQ3hYQnhVdWY4OE5jeWNMTk8xNTJnSFRqd1ZEVmJ1LU1pVVJwTkloZ0hmemMtcEdtalNBNVdCS2w3cVBjV3VPeVE?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 8,
+    "signal_type": "news"
+  },
+  "afdec6f2bcbbe9ba": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "バーティカルAIカオスマップを公開 製造・建設・物流・医療など19業種、156の業務分野からAIサービスを探せる特設サイトを開設 - 株式会社Lister - PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6U1lLS1NYUVk4Q3JzN241NXl5aTFiX05SUTZaM2JLQU01RmF4dDJZZHVkdkFlcUNsd2xRSU5aWUFGM3hYT2NuZ2xadnhMVmFRMjdHV0Fjek5kaEtDMGpBbUtPaGk3cmFFV0E?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 8,
+    "signal_type": "news"
+  },
+  "8cfbaec8da48ab97": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "リガク社員が執筆したレビュー論文がCrystEngComm誌の表紙論文に選出 - PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13eTUyUnN0SmZkelJ3OUNvUWhyWXpIVl9YamJ4OTA1a3BuSERvbWl0WE9ySEMzWXlCOFlFNnJrOGsyR09CMVhuQlJjT0VTOWg2dEZEOEFiR25NVkZpRVNZV0RqaVVZdXJFeUE?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 8,
+    "signal_type": "news"
+  },
+  "ae6d1ca777d0dfc2": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "酸素官能基の直接観測を実現。天然存在比 ¹⁷O-NMR分析サービスを開始 ～バイオマス材料から機能性高分子まで、構造・物性相関の解明を加速～ - PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBycU1BSVlrMEVYbHJxb0l5R1JLTnBkVlExREp0OS13R0tEWDFGY2dTRW9XQzJZLXNhanEtajVPbFQ2dmFYQUxjV3pPTVY4cEE3VWJzTzBaaWhpSkg2ZlFCbU1NMzM2Z3VIZWc?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 16,
+    "signal_type": "news"
+  },
+  "60b88e0375e97626": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "エーザイとWellmira、AI健康アプリ「カロママ プラス」で脳の健康を意識した食生活支援サービスの提供を開始 - PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yZEt5UnBsTkhFRUpMejJQNG5BVzRPbGljaHJaOHA0TkFHVFRVME5TMzg3M0hJcUFrbm1nWmNKWDhUVnFad0ZZRzlfTjlDRXdZMXVYVzh3QmlDRGpYdThoRm5VVmZVSy1xSnc?oc=5",
+    "company_id": "eisai",
+    "matched_company_ids": [
+      "eisai"
+    ],
+    "tier": "daily",
+    "score": 46,
+    "signal_type": "news"
+  },
+  "8e5169d8f6e4a758": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "切らないたるみ治療の技術を追求。聖心美容クリニック札幌院・前多一彦院長が独自の照射技術「Press-Moving Technique」を学術総会で発表 - PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wWm5FVlJoUlpLajdQeGVndGJPWFZ6cHJ4SE5WNG9UZ2R2NVZqaGxrWWp0NzZkUEdxdGI2dlp4NVA3OUxPTHlhTWh3dVEzWERNemhpRnFZTVlSQ3c3TklGcHpxakotTzFHRlE?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 8,
+    "signal_type": "news"
+  },
+  "95057720d8dd9106": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "李逸洋・日国会議員が横浜に集結！ローカスセルが台湾と日本の協力の架け橋に台湾再生医療協会が日本展開を共同推進し、広域連携の行動力を示す。 - PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90OHdpTml6cm9ONmpkU1ZoZUwtaGY2OHh4OWo0a1lCSHd0dERyc2F5b0sxTGxjUDNFMDJvVWdTTDhEWWwyOExUTlhoV0M2ZjFXNm0zMVdUaXFzcDBONHlOOEdjNjZBOVpWOUE?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 32,
+    "signal_type": "news"
+  },
+  "74845cbf479ec9d8": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "行政情報リスト 2026/12/10",
+    "url": "https://www.yakuji.co.jp/entry142837.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "c896d9317c401001": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "プレスリリース・タイトルリスト：新製品 2026/12/10",
+    "url": "https://www.yakuji.co.jp/entry142856.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 28,
+    "signal_type": "news"
+  },
+  "d6cb806a1ba6c005": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "プレスリリース・タイトルリスト 2026/12/10",
+    "url": "https://www.yakuji.co.jp/entry142853.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 32,
+    "signal_type": "news"
+  },
+  "7b203c446e5c9ff0": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "米FDAが成人の全身性エリテマトーデス治療薬としてガザイバを承認",
+    "url": "https://www.yakuji.co.jp/entry142840.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 34,
+    "signal_type": "news"
+  },
+  "18c7586016463a61": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "【富士フイルム富山化学】国産抗菌薬原薬の工場竣工‐アンピシリン国内需要カバー",
+    "url": "https://www.yakuji.co.jp/entry142732.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "b3a4da74e06e8247": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "【兵庫県薬】タスクシェア手順書策定へ‐行政と共通認識形成目指す",
+    "url": "https://www.yakuji.co.jp/entry142729.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "c53945451a41774c": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "【新製品】人気の超高圧ビタミンC誘導体配合シリーズ第8弾‐コンパクトで持ち運びに便利な「matsukiyo スキンセラムミスト」が新登場",
+    "url": "https://www.yakuji.co.jp/entry142779.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 20,
+    "signal_type": "news"
+  },
+  "4285b956dff8b5a6": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "医療機関の倒産情報 2026年11月30日 -2",
+    "url": "https://www.yakuji.co.jp/entry142778.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "72fb3c85b4feea0b": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "医療機関の倒産情報 2026年11月30日 -1",
+    "url": "https://www.yakuji.co.jp/entry142777.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 18,
+    "signal_type": "news"
+  },
+  "796e76d7f35e573e": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "来年1月にメディコピア教育講演シンポ開催‐「現代の肝臓病」を専門家が解説 H.U.グループホールディングス",
+    "url": "https://www.yakuji.co.jp/entry142775.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "c6c42e387fde747a": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "【アイリス】nodoca検査に新コロナAI‐新たなAI医療機器としてSaMD承認取得",
+    "url": "https://www.yakuji.co.jp/entry142769.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "25dc56e8226e68c6": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "【アトムメディカル】「ネイタスアルゴ7i」を自主改修",
+    "url": "https://www.yakuji.co.jp/entry142767.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "b2d478f0affb6e8c": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "【パナソニック／キリンビバレッジ】女性の健康領域での取り組み開始‐開発中飲料と「RizMo」の相互モニター実施",
+    "url": "https://www.yakuji.co.jp/entry142764.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "fa49962d95e39ad0": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "【インテージHC】ED薬など市場拡大貢献‐10月度OTC医薬品市場",
+    "url": "https://www.yakuji.co.jp/entry142731.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 16,
+    "signal_type": "news"
+  },
+  "ba0200cd684bd9ec": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "【大阪府薬】逆ざやの発生状況を調査‐薬局経営への影響懸念",
+    "url": "https://www.yakuji.co.jp/entry142727.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 0,
+    "signal_type": "news"
+  },
+  "72f72b5f225f855a": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "健康増進支援薬局とは？健康サポート薬局との違い・認定基準・要件・メリットを解説",
+    "url": "https://www.yakuji.co.jp/entry142770.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 18,
+    "signal_type": "news"
+  },
+  "bc91715149dcdcb7": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "行政情報リスト 2026/12/09",
+    "url": "https://www.yakuji.co.jp/entry142749.html",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "f31d4d2c86a3bb49": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "创新药指数不止一条：科创创新药ETF汇添富(589120)标的指数的四个“不一样” - Jiemian.com",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zWXpRMHNIZHhZNk5JbFV2akNXQklkRFlJUjRXZDN4b3RNVmF6YmdCYUd1cnBWOVZBS2lzN3hSc0E4cXZnMHhSSnRGenc5VHpFUWdsWkVxakE?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "831c98381d023419": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "港股通创新药ETF鹏华(159286)标的指数涨近1%，科伦博泰公布TROP2 ADC芦康沙妥珠单抗研究数据 - Jiemian.com",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84RVJ6OUYxaUR3WG1maEJ1akRpcHZWOFRjbGhnR1B5QzlMa1dJQmdoTDZtS09JVV9uS2c2ZWZma2g1eXBfZGU1ZG4yUUxyQjBnSmRXWHBNWVc?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 32,
+    "signal_type": "news"
+  },
+  "a589ebaa610207e0": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "港股通创新药医疗ETF富国(159506)备受市场关注 - Jiemian.com",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04bFZuaWdGOGFDaEFkb3Jna2RwekFDZkh5WGJvQVpRSDJxSmVUUjFhMWRCNUEyWEVpcUQ4UDhMOVNUNlpRQmZOb3pFQ0RwbDlaUEtlTWJESU0?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "300f67b16b6f75f1": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "前11个月中国创新药对外授权金额近1700亿美元，港股创新药ETF博时(520690)跟踪指数涨超1% - Jiemian.com",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzUjFFWHBhUHBWaEtFajZuLVpWN0ZGaUtaN3dheWdZU0dYX3IyQU5iNWRXX0VabXpBU1FIc2ZoODdHZmRsU1N1SWFEa3RpOU5RaGNnRThEZXE?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "9090a877cac7dfd4": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "新版医保及商保创新药目录将于元旦实施，南方基金旗下港股通创新药ETF南方(159297)备受关注 - Jiemian.com",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tS19Hd2ZNOUJFbHItZDlXYUxMdGhadWZVckVQSmxZVVVKdXo5dUQ1bnZ2OWZyRi1JLXVJU0hNR1hNY2hDNjQ4NFVXcjh3MDF5SmN1bnl5S0M?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "22a0477a985127e1": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "最高44亿美元，小核酸出海再添大单！港股通创新药ETF华宝(520880)放量收复半年线！后续关注临床数据窗口 - Jiemian.com",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Bd09XNzhTLVJmaFl6NEZoUktBcHRJczFWQVB2bi0yb0NhZ1cydmQxVGN5WlBJVWFMbkZWeTVxZ1NfOUdCcUl3aTRnV0x1QlZaTG5lVlpJaWo?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "9d55323198ec4372": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "最高约44亿美元！瑞博生物siRNA药物出海！科伦博泰ADCⅢ期报捷！科创创新药ETF汇添富(589120)指数涨超2%！ - Jiemian.com",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nMElZMS1wcVpXdzcyMEx2T0puNE9hMm41a1I2U2xHaHVFamZBblBpY3VyS0VPN0JBQWVvTWJob2I1ZnVHSWRUUjU3V1NtNEN2REdzdXplT3g?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 32,
+    "signal_type": "news"
+  },
+  "4925d083cf480c6e": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "科创医药ETF鹏华(588250)标的指数涨超3.1%，1至11月医保基金预付927亿元 - Jiemian.com",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wNGY5eC1OSm5rWF9jUjhOczhxb0RjMDJSeGFvNUM3bFpkVkJtenJGS2hiLVJCbWpJeW5vY2pEMVlTei1rVGlsRGRfQkNhcHVVZ0w4dHY0eUY?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "6fe6135518c62dd9": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "港股通医药ETF鹏华(513700)、恒生生物科技ETF鹏华(159130)交投活跃，政策叠加产业利好催化创新药行情 - Jiemian.com",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82QzF1UUg2ZnppQXpybGc0emJaUWR6R2trWlNwaWFJYU5CcFhtZkpIRTR0OHkwVEh4OGdhYlp6YTUtVE56UHk5T3RId0xBLVNZMTdoU19Oakw?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "67f30c540c091116": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "商业头条No.155 | 百万元“抗癌针”叩开医保大门 - Jiemian.com",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KbW84emdObmhBMjhOUmxrQVFGUjVPNllqYlhSY2tRX09mZk5QdndDZ0xWOHBJc0U5SXlNRFlZZ0FPRGJRVVBZR3pPV01Jc19fOUpSbXN0ZHg?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "d8e0351a609798eb": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "华泰证券：港股短期或震荡筑底，回调中可继续持有国产链龙头与创新药 - Jiemian.com",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwUGR6X21UZk42UmE1ZHRGNV9XZ0pFb1NnQnhvMjBMdTNWMG9kSVlDc2tMa2tlNEZGQmJSLXhHdldXdUdLcUJVVDZxSlAwZl9kbzlScURQV2I?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 26,
+    "signal_type": "news"
+  },
+  "08f02349479e74c9": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "不烧钱的氢能公司资金来源解析 氢能企业盈利模式与造血路径全揭秘 - eu.36kr.com",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wTk55MVF1cENPOFR2NjBrVGZwZkxSYXdJNTVIeXl0VUdRQTVyNGZURW5kQkRSTU0yaTNjbjdwUmdXWWxXUnllcXZnTDZYQWU5VXRr?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "d33a03e498441698": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "中国贸促会会长任鸿斌会见美国药品研究与制造企业协会董事会主席、美国默沙东公司董事会主席兼首席执行官戴福睿 - 36Kr",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxYjktMl9LOGpZeEJjaGJLYTlLcWtDRTZWSTNDZl9VUWh4UzEwd0ZnckZub1BhMWo1M3YtbjluazItVVduTG1LUXRKZmlvVkRKazZDN2FmUWk?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 18,
+    "signal_type": "news"
+  },
+  "89c8574af5efa897": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "天齐锂业：原全资子公司引入战略投资者交易收到ATO审查决定，基础方案拟调增应纳税所得7.98亿澳元 - 36Kr",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqVm5lbGdtNzF2M19kb0hDV2RDaUFiX1ZlYldvWFBUVjRQQ0dUc1p6ZDlxZVhJdW44ejhJczhOdTY4eFRaRzdBRjdqRm5vYkpEUGpuTHVoQV8?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "553a049d34526c50": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "MEET2027智能未来大会在京举办，量子位发布2026AI十大趋势报告 - 36氪",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFMndSQnJhNU1zaHlDeTJqZ0tkV1dzVkNTVENEZUR0LWdEYXpWZTBDajUyazRhWkl6dG1sN2VvbXhoYzZvaDM5V3Facm9tdw?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 18,
+    "signal_type": "news"
+  },
+  "7600622c138c14a7": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "暂居年度收益第一的基金经理，没有重仓AI-36氪 - 36kr",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2NEhxalBHVkkxTXI2d1NTeFQtVjdKX2w1Mjl3TExlZWVKbHQ0U3lqbTJYMjB6MGlYWGxBQmNRNUUxbXktYWZTaFVPY29QODA?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "d52ebdb0888d299f": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "五年前拼命买，现在排队卖：全球CXO集体做减法 - 36Kr",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OZDdybGRTekVKUE9hSXFMQTE1cUNJNEhvSDMyd1JWME5PSEVCaElYa3ZWMHNRWFJhRWVrWkNQY0o4Ql83RTNLYlVJclB0dw?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "c73c3f97cba7567e": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "美联储加息落地，A股反弹能否持续？ - 36氪",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KWl9zY1VYR3pJbVp5V2FZZTZ3T1FpZDEyT0U3RGJ3cmFIekIydnFrNzJpcGFxU1YwMktZTmNDX0pPRTJIS3VFNmxyTG9Bdw?oc=5",
+    "company_id": "",
+    "matched_company_ids": [],
+    "tier": "archive",
+    "score": 10,
+    "signal_type": "news"
+  },
+  "8de06a0070e7d45c": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Revolune and Bio-Techne Spatial to promote a streamlined workflow for RNA and protein analysis using RNAscope™ assays and Illuminate multiplex immunofluorescence Kits - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdENpRkZkdldQQ2RCZzIxeUl3MkhkVEhOcDRfTTFkczd4MXBjeGYxOGw1Yk1kYjBoRW01SDdOZzhSUVQ4by1UNXo0RGRVTFR4NVNQWExkdXZZanZCcS15ZWpfak9FUVBoOUtNem5mRHBDcGdBMXQ1WjFBS0JsLTQxR3V6UXc4QS1ZUFNRUg?oc=5",
+    "company_id": "biotechne",
+    "matched_company_ids": [
+      "biotechne"
+    ],
+    "tier": "archive",
+    "score": 46,
+    "signal_type": "news"
+  },
+  "c894000e153bc045": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Sino Biological Introduces 4RISE AI Validation Solution - Technology Networks",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLWpaMW1hcC1tRFNsWWhjcFR6RDhKYUduNnpxYmdSZkZrN003RmRLUVNiU0tkUHdMLU84c3lGM0NfeXdfLTJZNHFqNExtMnM4SHZlZ0d5TnFwb0pHY1VYTG1IdjJlWE4xVC00WXNWNUJTQ3ZJNk04OWs5Q0VxRFdkZ1o0enhNeXNjaFhJak15M2xkU2xtN0stbDRTa2dPVTk3alFhY2pLLWR5YmN4UlpHRDF3d202d0dDdVBEeDUxSQ?oc=5",
+    "company_id": "sino_biological",
+    "matched_company_ids": [
+      "sino_biological"
+    ],
+    "tier": "archive",
+    "score": 40,
+    "signal_type": "news"
+  },
+  "8ef9ee4bd6b8eb92": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Sino Biological Advances AI-Designed Molecule Validation with 4RISE™ - Eastern Progress",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc05hUG9MeGRBRXhWdmptT1I1cWp3R0p3R3lXczI1RXExZWFuZ1A4aFp5ZFNiYUhoV05oR08tcGRnVzdkRUhHSng2YzR6S01aVE9XcjFlbGYyR2ZCaVBCbEh4Wm9lb0dZTVVBblBaWGd0M3A0OERGN0dmUkp6dGlmTGhLb2NsOHI3SkRsTTZNY1NuMzZOeG9wd1NtdlEtWDB3NVFyQkJYWE5ZZzMzcGFTQmEzN1ZlUDRYS0lCOVRnX2lwNGpLTFRDVFlEX3hza05UQlluUGZEQ2lJcXkycjRrck9LWQ?oc=5",
+    "company_id": "sino_biological",
+    "matched_company_ids": [
+      "sino_biological"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "a668904d5902f96f": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Merck KGaA, Darmstadt, Germany, Completes US$ 11.3 Billion Acquisition of Bio-Techne - Bio-Techne Corporation (TECH)",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORU5JOS0xSlFVNkI3X2Fueko5TVp2UVNjMjlmSXhwemV0MUcycFRNOTJZQk41bG94MXhvRi1oQ2pucnB2SjA5aDBSeldsNkJndTRPTmNKbE0wbDdVQzZNckxRa20xcTBKR3ZUaUpRT1ZIWnhaWkJmOWd6blhlUEptbk5OVUVpbWZ3NkVLRlV4Y2x2Y1lSZERCU1ZScTc3NEdqNEN3M25wSFdoTkgwZHA4SXJidw?oc=5",
+    "company_id": "biotechne",
+    "matched_company_ids": [
+      "biotechne",
+      "merck_life_science"
+    ],
+    "tier": "archive",
+    "score": 38,
+    "signal_type": "news"
+  },
+  "f0193ee8dea3b4e3": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "NovaSeptum Cell Culture High Purity Bag, Single 1000 mL 2711-11000 - Merck Millipore",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vOVlVV21YS1g5RWVjYndGTGxrVGtkU0NtbnVrcUVtZVRSSHpfbVhhUVU2b2ZkemhsLUlXUWF1TDJzVTFqdFVEQlMzSlEzWUJlb1lhdWE0bUdfeC1OamlWWlFEWnZ6V0Rh?oc=5",
+    "company_id": "merck_life_science",
+    "matched_company_ids": [
+      "merck_life_science"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "69946f9f01d4b6e2": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Mycap® CCX - Transfer Assembly - C-Flex® -Tube Plug - 1/8\" ID TPE - Sartorius eShop",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdVNIWUZveEZGbjgtUG9SelBQYnBQS0JKZjNyX290OHQ4eklPZ3Y3dUVEZVhtV3RzR09ZQ29IZFRUcktpR0NMWE4yc29JZ2hPS1dROEJfUXBJQ1p0bXZhd1ZyczFabXlYSWRrLVpON19Da1lRRDl6UHFzclAzSjBCM3o2VXkxaXJxZDBJbEw0eE9tUUVBYzg2UzZnQ2J1V1dwUmdycjVFQlk?oc=5",
+    "company_id": "sartorius",
+    "matched_company_ids": [
+      "sartorius"
+    ],
+    "tier": "archive",
+    "score": 25,
+    "signal_type": "news"
+  },
+  "1e68ee8f758d615b": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "ReliaPrep™ RNA Miniprep System - プロメガ株式会社",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdWd5QjY3cmFWYW4xSUVlSWZfVnlXajBXOG9OTHo0YU9ObVE1NC1SYkNtYnF3NXhNbHEtYU5oSDlQNlRPeG1sazdtUkNTWDB3ZF9QVXFtY2k4V25NYXRsaWhfV0d4b3lpUHluQThPMjdZNnQ3RVpkamhEeXUwWnVwdWFNTk11UlZmRkJpRUpycE04TGlaZVhXYTgtUGhTbHlnbDhvLQ?oc=5",
+    "company_id": "promega",
+    "matched_company_ids": [
+      "promega"
+    ],
+    "tier": "archive",
+    "score": 25,
+    "signal_type": "news"
+  },
+  "bcb69cdee00dea77": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "LSRFortessa™ | High-Parameter Flow Cytometer - BD Biosciences",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGROelU3OTRkR2lYVGVvVkRQY3NSSkN1NmU1TUstUF83d19qclRfTk16dGVBZlNmSFlaa1NveHhzUFR4Yld1aEhGTk9mTjZLZUkwc1hac090SmJhNmdtbXpEY3N2d1ZNcHVkSDcxVUl6SUkydmJtNEZlMmZtTmNrVzFlR1dvdHFNU2JBeGxhbU9lZ1MtbDhwQzdqM0Q?oc=5",
+    "company_id": "bd_biosciences",
+    "matched_company_ids": [
+      "bd_biosciences"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "b6653ffd4a2a5cc1": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "C6 Flow Cytometer 1-year Maintenance Kit - BD Biosciences",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbm9UdmpwZ09UNzg5Z0M0NkxTTFUyUDNuUkFIeHB6emVndUVNeVFpWXgzd25WbGdBMEhkUU9nbVh4dy1PRloyTE01cU5pSnR2Wi1ldTVRN3J5dTNrUVp0SV9FTERqa1FrUnhCaXZMTi1JWmMyVngyOF85dWVObkxGMTE4Ul85cVZLV3NNakZJWXIwZ0JBU3hyYjJpVm1yOEhMSG41b3RGQ0l1S2JTUUk2SldhVE9MUzdzSXhVQ3Y2N2NpSWFkT3V2ekZUT3RQM1Fw?oc=5",
+    "company_id": "bd_biosciences",
+    "matched_company_ids": [
+      "bd_biosciences"
+    ],
+    "tier": "archive",
+    "score": 40,
+    "signal_type": "news"
+  },
+  "801ea56366f3b02c": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Cell-Free Protein Expression Services for AI-Driven Protein Screening: 2026 Guide - Sino Biological",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4N1BIbHNQRkJyamtzNHY2RHczX0tURGh3enQwSWh6Wk5EaWpqLXhULTRzRFZXNUNHNWkteWRyNTNZVnJncmV0U2s1TWJvMmh3SlU0SXBDQXNGYXVUNVFfWEYwd0xIbkZUbXhPNlhnaHpuMHUzOHgxaHZfdXA?oc=5",
+    "company_id": "sino_biological",
+    "matched_company_ids": [
+      "sino_biological"
+    ],
+    "tier": "daily",
+    "score": 40,
+    "signal_type": "news"
+  },
+  "b4808a52bb3c9d39": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "「輝く女性の活躍を加速するリーダーの会」への参加について | 武田薬品 - Takeda Pharmaceuticals",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnBxODQxUml0S3NmckgzZmZkMFl6aWVvVk9jSlBHZVF1dzZKQi02bnJsUEJ2VGViOEZGMTBFNzV4cVNUZVdoN0xRZTl1cHdzQmNyakUyQWRPRkZuSU9jazhXSjNTbGtXNmVsT0Y1MVJlOW42QUVqeVJCQTQzYWVvdHlwNmpmR2ZhYml6TzRWYktCV1VTR2o1WVVqRQ?oc=5",
+    "company_id": "takeda_pharma",
+    "matched_company_ids": [
+      "takeda_pharma"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "66d44d7962a7336e": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "武田薬品 抗Claudin18.2ADCのP3試験で好結果／持田、つわり治療薬の国内P3開始 など｜製薬業界きょうのニュースまとめ読み（2026年10月26日） - Answers（アンサーズ）",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PX2haU0gycWpRQjhVRndLbDZaZzc2WlF2Mzk1TnBEVGdQb0U5MGdadm9yNldndXhTNEZ1bTREUVNWR2xkX0NkcFB0XzA2LVkxaU1MbV9TZw?oc=5",
+    "company_id": "takeda_pharma",
+    "matched_company_ids": [
+      "takeda_pharma"
+    ],
+    "tier": "archive",
+    "score": 40,
+    "signal_type": "news"
+  },
+  "2358605e316f8bc1": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "第一三共、薬剤の異物評価をロボットで自動化 品川の拠点で導入、シミュレーションで良い動作探索 - 日経クロステック",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Dc1R2WmYwdlFMYk5ZYTN6VVVxaEI3Z0pPazczYnJxanF5Q185SllmMWFJWkNrWnNGR09sZjBYaG1sbUhPRHdGcnlCNVQ3VnBBUmlSWXllUnFzX0ZHemFNZWlDM29yNmFo?oc=5",
+    "company_id": "daiichi_sankyo",
+    "matched_company_ids": [
+      "daiichi_sankyo"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "9d6b8ae0527c3844": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "胃腸薬やロキソニン値上げ 第一三共、最大４０％ - 山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZb1hFNklUUnJadUNEMlotVHcwcUd6b0xFZXlIZW1kcUx2b1lTem5oUjBacmhaT1lYRGljOE9aQTJOOS1zMUk1WmVDc1JDWFB2LXc?oc=5",
+    "company_id": "daiichi_sankyo",
+    "matched_company_ids": [
+      "daiichi_sankyo"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "41a7a39bbf223035": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "前場コメント No.9 トヨコー、ハードオフ、クラウドワクス、ＴＯＰＰＡＮＨＤ、第一三共、王子ＨＤ(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXBxNUMxX3o3N2xibEthdWxIWWJnN05RaUE3bFdaUUNaOU9KVVlsdm1rNGJQOW5FOWhmVnNJWDRnenAzUUFtaHNTaGc2NXZCUXE5aTg5QjlCc0RZcENxenlXU1BYNEFzV29iUXZYTGw5SEN1R3ZGSF9jUkdEaGs3ZENIY0JjUE0?oc=5",
+    "company_id": "daiichi_sankyo",
+    "matched_company_ids": [
+      "daiichi_sankyo"
+    ],
+    "tier": "archive",
+    "score": 38,
+    "signal_type": "news"
+  },
+  "91976f308f2fc08c": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "【アナリスト予想】第一三共、27年3月期経常予想。対前週0.2%上昇。(アイフィス株予報) - Yahoo!ファイナンス",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLXdjV2Q1MS1hN1NqN3V3TGFFaVlWYnhiaGMtUktldlZtY1o5a2xyemNxcWY5X3hhTG5ja0ZEZy1XTnJxUWxKRWZNRFdlMks1RnRiVGlhQXhYWndNTHBFbE1vN2NzSHVfN0loRXNCZnVEdVJFR2tVMEo0RVBjREE0RGQ3VmpRZU0?oc=5",
+    "company_id": "daiichi_sankyo",
+    "matched_company_ids": [
+      "daiichi_sankyo"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "c0a3dd158622a7aa": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "早期アルツハイマー病治療剤「レケンビ」 ドイツでの償還条件合意 エーザイ - 医薬通信社",
+    "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOU0pES0hTd2ZwdmVLa1ktWkt0OGxkd2tpRmVndmdqdGJ5OUxCZktJNlFsVkJkeDlLa0VGdW1zWFhscW5CY1htR2I2ZmpTSml6M0VGYzBocnVLOWthcDlpV0NTUGhIT3BTNGdfeXZrNU9oMFNnZFV5QTBTU1Y5a0dUT3AzVXRid1VFczJjN1o5ZEdGa3FoTUVVbWtYb0J0YTNWend6MTgzcTUyMDZaSzhVMFFpM2JxRmZvYjJHV0RfaTJGS3FDYXVsR3dCazhiYVU4RXlnQlVNdmQ0ZjBkM3RNWHlnVTV1dXpEM0ZKUTFPM0NsajFVeDE0Ty1KSlRjRVI4cGhFLVQ2OUJLUngzQXlQdTRXTWJubHY1Y1BPSi1nQTdRaFdfWnRSUzJaX0lDUzNwdDRPQ2JySTM1VlhCeDJJWFVWSU04TU9LU2tWdnpvbS0yOUU5UV9xS0tn?oc=5",
+    "company_id": "eisai",
+    "matched_company_ids": [
+      "eisai"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "cddfa69257e8b157": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "中外製薬、医療関係者向けサイト刷新 他社サービスと連係し情報提供 - 日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jM0FrblV3b3MzSkF2dV9wbS1FT1I0cWlXSGc4Nk00ZGFqZWVnaVFsbERTZ0NEVDZhZjlzNW12Z21rWDBsUGEwZzhiWU03U3VZR1ViT0xRN3ZmV2FFLUoxODdTYTBVakFpekxVVQ?oc=5",
+    "company_id": "chugai_pharma",
+    "matched_company_ids": [
+      "chugai_pharma"
+    ],
+    "tier": "archive",
+    "score": 38,
+    "signal_type": "news"
+  },
+  "cda4b31c0c098dd6": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "オープンイノベーション | 研究・開発 | イノベーション | 中外製薬株式会社 - 中外製薬株式会社",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hTWVSYlJLcUZneHVsOFl6SzR4R1ZBbWlTQ2RMWGlZd2JvaDhtZ01vZkxhT1JwZTl6YW9qblJwLWJYQWFOSXVCLWpHOUN2dHlwYWVpRjVVRHdFdmNreE96NzJ5ZV9BYnFq?oc=5",
+    "company_id": "chugai_pharma",
+    "matched_company_ids": [
+      "chugai_pharma"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "f6d8855b9b48e853": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "CHUGAI INNOVATION DAY 2026 のご案内 | 中外製薬株式会社のプレスリリース - PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WVEJCaV9IZnlibVJhMjRNTzR1M2JpSnoxYTBlck5McG9tLXh5VFM2akVOT0ZjODUzTTZ4R3FGOTA4TThYdnZQbnpSUFF3eWxkYU1uSGt2eFRMcU5oVnZuOTZiTllMajgzNXc?oc=5",
+    "company_id": "chugai_pharma",
+    "matched_company_ids": [
+      "chugai_pharma"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "10c6b889c76bff5d": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "【移転】八重洲二丁目中地区に中外製薬、オフィス6カ所を集約 - 日経不動産マーケット情報",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lanVzTGRCeHFOOEt1NHo0ZDBraGs4bGhXWFVwN0NJRk9UdjdiTW5BTTJtTmJKVEpoeUEyRmRzd2dxOVBla1dXVE04NGRtTjJlOC1LUEpNTWdFcEdVakxwMjFR?oc=5",
+    "company_id": "chugai_pharma",
+    "matched_company_ids": [
+      "chugai_pharma"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "ae08b5c47360881d": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "AMED SCARDAによる「ワクチン・新規モダリティ・治療薬等研究開発事業」への 「RSウイルス低分子治療薬に関する研究開発」の採択について",
+    "url": "https://www.shionogi.com/jp/ja/news/2026/12/20261210.html",
+    "company_id": "shionogi",
+    "matched_company_ids": [
+      "shionogi"
+    ],
+    "tier": "daily",
+    "score": 40,
+    "signal_type": "news"
+  },
+  "a7ded534327c0132": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "【 弱点克服へ！】塩野義製薬が米国や英国のバイオ企業を立て続けに買収 - マイナビニュース",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tcnV3X201ekhNZDNodDFXN3d1Vzg0NVpwMTB6UXA4TlhlQlEwQW5ocy1NX0VMX3lMcW1vb0RkeDlSTEJnWWpqTXl5MVRad1JOMC1ORXZBaDRnRUdLVVU4YnhYZ1ZfU2R2?oc=5",
+    "company_id": "shionogi",
+    "matched_company_ids": [
+      "shionogi"
+    ],
+    "tier": "archive",
+    "score": 38,
+    "signal_type": "news"
+  },
+  "3d1b754556428e0f": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "ＪＣＲファーマ---大幅反発、伊社とJR-141の独占的ライセンス契約を締結 - 47NEWS",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UM0hMWENOdk1od0FIQmFlRF9oWTJacElWSUJkS25IZER6S29rWk1GMUE5ajRpbW51OE94TzdsaWtXWUpPUHRMWDgyUQ?oc=5",
+    "company_id": "jcr_pharma",
+    "matched_company_ids": [
+      "jcr_pharma"
+    ],
+    "tier": "archive",
+    "score": 38,
+    "signal_type": "news"
+  },
+  "b8844101614a4870": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "JCRファーマ、増収減益 - 日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90N0VpcDV6MXlKX2dxbllfVFBFYUJoMklMVXM1OGdXUmk3R1d0MUhkV1Q4NDdLNnBvTnd0cm5ESHlWVlZCSk9qSHFpU3hrY2tyUmhaNGNRQXhSaWhkSkFaVUtrbXFCNHhHa2lsMA?oc=5",
+    "company_id": "jcr_pharma",
+    "matched_company_ids": [
+      "jcr_pharma"
+    ],
+    "tier": "archive",
+    "score": 25,
+    "signal_type": "news"
+  },
+  "f479f9cc0a7baac9": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "前日に動いた銘柄 part1 KOKUSAI ELECTRIC、東京エレクトロン、ペプチドリームなど - 株探",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1NlVDT294b3NHUm5TdXh6c2NJNE85bE9RdDdtOGJMQlc2TXVSeU5IRkM4RHh4cUV3ZGxhazMwZTdubGVRT1h2R1M4TDBZeE5IdXc?oc=5",
+    "company_id": "peptidream",
+    "matched_company_ids": [
+      "peptidream"
+    ],
+    "tier": "archive",
+    "score": 36,
+    "signal_type": "news"
+  },
+  "6d6ea2f01f3f47af": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "ペプチドリーム－急落 Ｊ＆Ｊとの共同研究で臨床マイルストーン達成 - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QWWxJYmR5UHR3NWxkTDV1dGE0ZnhIVVllamlvMXRVdko4aFVpTzVfeHhJU216ZF9YNmhkUGNKRHRSdEdMUHo2Q2RMQkhhZGpQMVlRcUxDYkdkNHVyZW13OV9zUFBiNU9tbEh2QS1pcw?oc=5",
+    "company_id": "peptidream",
+    "matched_company_ids": [
+      "peptidream"
+    ],
+    "tier": "daily",
+    "score": 54,
+    "signal_type": "news"
+  },
+  "07c163c6a1d592c0": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "ペプチドリーム---大幅続落、提携先のノバルティスが放射性医薬品の開発を中止 - 株探",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tcnEtNXNEQ2o1VUpMVzBhQlA5Z0FvWFFkcGQxVUc5UzdGb2ptNlhONkVSREF3Uk9kM3BHeFEyblc2Zkh5YTlhU1YwbWo0MHRaMFE?oc=5",
+    "company_id": "peptidream",
+    "matched_company_ids": [
+      "peptidream"
+    ],
+    "tier": "archive",
+    "score": 46,
+    "signal_type": "news"
+  },
+  "aed8294885055d53": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "きょうの小型株振り返り－TOPIXスモールは反落 ペプチドリームが急落 - Moomoo",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mOGRHWUlENkNxME9ybDlVREdtZkJyR2c0YXp0ZFNoVWJ2TWZHcFE1YVlvcDUxUGJ1dl9PUnpvdUk0bWMwdnZ3ZUh5cEVOSWwtTm5kemVCTVV3UVkw?oc=5",
+    "company_id": "peptidream",
+    "matched_company_ids": [
+      "peptidream"
+    ],
+    "tier": "archive",
+    "score": 36,
+    "signal_type": "news"
+  },
+  "7122883687e53b2c": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "出光興産、科研製薬の動物用医薬品・農業薬品事業承継会社を買収 - マールオンライン",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0Z0k0QkNMTEVfTlh6NWwzejdwdC16RnNMWURrcEhIQjJCZUl5QUlTZWZDYVd3bzBCUzllTUoxR2Z5MXZ4SmtQSmJCOTl4WFdyYm9nSlh5RVhYbm8?oc=5",
+    "company_id": "kaken_pharma",
+    "matched_company_ids": [
+      "kaken_pharma"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "594b3ddda965b00c": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "科研製薬が農業薬品事業を出光興産へ譲渡 売上高62億円、新設子会社の全株式を取得（ビジネス＋IT） - Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pcFBaVmlKc3VNTUo2Y3VGQkotWHpLRnpMQXVvOUV6bU5mZno4blRzemhWZnZSSlFvc0NpWl9YMnd2OXBpWmVYS081ay1HRHM5a29xbmNGa3MxZnVKTXVfME8tWjZuSDlqc0ZVSWJuVG9jSHJ1TGY5Nnk1S3cxVlU?oc=5",
+    "company_id": "kaken_pharma",
+    "matched_company_ids": [
+      "kaken_pharma"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "daa6e08e319c6cb0": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "出光興産－続落 科研製薬の農業薬品などに関する事業を取得 - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xbzJ1dlBZNlNEckNTdGg1NGFkRzJBcDN5VkdMQ2tNUXNETzNtRkZVYmo3QVM2eHVZZmloeE92MV80ZDFrbkNYU3RSa2xkOHBaaDZlYjBXREFXZXZLU0RKVVNVOGNlLThXY3RUaVZhTQ?oc=5",
+    "company_id": "kaken_pharma",
+    "matched_company_ids": [
+      "kaken_pharma"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "aeb5e24ce8c1641f": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "出光興産、科研製薬の動物用医薬品・農業薬品事業承継会社を買収 - マールオンライン",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fLW83OEhVX0RTRE94OVlTYWZZTHhDRTNOdE8zcmN1dkxMcnJMa3V2d19CVXVHRHRNTkk1Z1BwTGdCUVNxMFhfMFN2dFE1MUNRLU5Jbkgzcw?oc=5",
+    "company_id": "kaken_pharma",
+    "matched_company_ids": [
+      "kaken_pharma"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "ed83d15d75fe9498": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "代替薬の｢選択肢ない｣患者に戸惑い キッセイ薬品販売の血管炎治療薬､年内にも承認是非判断 - 信濃毎日新聞デジタル",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qY3l1UlU0aFJDRWtuZVhqbjlpQXZvZWFZUWtMcm5HeHFONWt0LVJQU2pxdTZ5aHM3SE8yOWhuc1UtOWpKZTBFZHBUbkdjTEw4OXlIYTJWUjFRTy12aGdUUHpPWU9WdzlkeTVqc0g3Tlk?oc=5",
+    "company_id": "kissei_pharma",
+    "matched_company_ids": [
+      "kissei_pharma"
+    ],
+    "tier": "daily",
+    "score": 48,
+    "signal_type": "news"
+  },
+  "c1e0aa61fd1c2258": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "Presentation Materials Financial Results for the Fiscal Year Ended July 31 2026",
+    "url": "https://stemrim.com/english/wp/wp-content/uploads/2026/12/bea695413d232b5219221285d905ffbd.pdf",
+    "company_id": "stemrim",
+    "matched_company_ids": [
+      "stemrim"
+    ],
+    "tier": "archive",
+    "score": 0,
+    "signal_type": "news"
+  },
+  "c1d8c5301edcdb62": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "丸石製薬株式会社 代表取締役 井上勝人がクリングルファーマ株式会社＜4884＞株式の大量保有報告書を提出 - ｄメニューニュース",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa0d2NC1raWtkRUN0Qzh2aGlRdDF0Y0EyV2pZTjFmRnJrZ1pHZ09WUk5BMVltUjBIcDdvbW1sNXBVLXFVbUJZUFdGeDZjbWF3dWhJWmxPWDhKQl9RWVZFTnNoUmJQbmJubTdlTnJ4U002Y0VlWHdtS1JRUllNTkQ2MHB3MEjSAYoBQVVfeXFMTjhJUC1lTnk3UGhWS3VTQ0luMFUwVFlNTG11anhhM0FZY0liUUc0QmxRX1hESWEwUkpJLUozWEdsOHVCLThTYlZacVN1Rmo4d2VQWnhSNm02eTRvYTc5M0RLWW5ZOEpXZmIzQW91aklBbURGUVNqdGtVNDlNbkVWUHFNQ21nMjBPOUtB?oc=5",
+    "company_id": "kringle",
+    "matched_company_ids": [
+      "kringle"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "62b1e653525769f4": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "クリングルファーマ[4884]：資本金及び資本準備金の額の減少並びに剰余金の処分に関するお知らせ 2026年7月15日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVdW5NZDNYSzA4Q2FWQXZtbmFSQVpFTE5EV3ZzZnFidnVqM2Z0QXdUTWprTkRMa0lqYnBaZ2hEUFNmbjdHMEdwaVBJd2ZhaHpoU0p5X3V2YkMtMGhQVXplalVCQ3loUTJNbkE?oc=5",
+    "company_id": "kringle",
+    "matched_company_ids": [
+      "kringle"
+    ],
+    "tier": "archive",
+    "score": 25,
+    "signal_type": "news"
+  },
+  "0ef33a9c077a7835": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "【メディア掲載】日本経済新聞にGAIA-102の研究開発に関する記事が掲載されました",
+    "url": "https://gaia-biomed.com/11202",
+    "company_id": "gaia_biomed",
+    "matched_company_ids": [
+      "gaia_biomed"
+    ],
+    "tier": "archive",
+    "score": 38,
+    "signal_type": "news"
+  },
+  "7c3818373c673d97": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "GAIA-102の凍結製剤化を支える解凍後調製技術に関する論文が「Molecular Therapy」に採択",
+    "url": "https://gaia-biomed.com/11188",
+    "company_id": "gaia_biomed",
+    "matched_company_ids": [
+      "gaia_biomed"
+    ],
+    "tier": "archive",
+    "score": 30,
+    "signal_type": "news"
+  },
+  "c34cd01ffd2bd00b": {
+    "first_seen": "2026-12-10T12:28:16",
+    "title": "窪田製薬ホールディングス[4596]：ストックオプション（新株予約権）の発行内容確定に関するお知らせ 2026年12月10日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CT2VwQUpnQWRDbXJGSEhZSGtubjBSR2RhV0hNNVZLX2xoUjMxYk9FYnZpREpFRl9GOG5lMGxJQXE4SWpObnEteWZpdEdWUnVsUVFXaGhOdWlneDR3dmdwNzRwUm9qSFMxR2c?oc=5",
+    "company_id": "kubota_pharma",
+    "matched_company_ids": [
+      "kubota_pharma"
+    ],
+    "tier": "archive",
+    "score": 38,
+    "signal_type": "news"
   }
 }
